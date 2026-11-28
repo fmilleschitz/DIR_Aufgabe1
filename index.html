@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TNotes – Markdown-Editor für technische Dokumentation</title>
+  <meta name="description" content="TNotes ist ein Markdown-Editor für technische Dokumentationen und Code-Notizen mit direkter Git-Anbindung.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/site-config.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header" data-include="header"></header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div>
+          <p class="hero__eyebrow">Markdown-Editor mit Git-Anbindung</p>
+          <h1 id="hero-title">Technische Dokumentation, die mit Ihrem Code wächst.</h1>
+          <p class="hero__lead">
+            TNotes vereint einen schnellen Markdown-Editor mit Versionskontrolle.
+            Schreiben, versionieren und teilen Sie Dokumentationen und Code-Notizen
+            dort, wo Ihr Code bereits lebt.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="#preise">Kostenlos starten</a>
+            <a class="btn btn--secondary" href="#funktionen">Funktionen ansehen</a>
+          </div>
+        </div>
+
+        <!-- Editor-Vorschau als echtes Text-Markup statt Bild: skalierbar, übersetzbar, für Screenreader lesbar -->
+        <figure class="editor-preview">
+          <div class="editor-preview__bar" aria-hidden="true">
+            <span class="editor-preview__dot"></span>
+            <span class="editor-preview__dot"></span>
+            <span class="editor-preview__dot"></span>
+            <span>docs/api.md</span>
+          </div>
+<pre class="editor-preview__body"><span class="tok-h"># REST-API Übersicht</span>
+
+<span class="tok-m">Stand: main @ 3f9c2a1</span>
+
+<span class="tok-h">## Authentifizierung</span>
+Alle Anfragen benötigen einen Token:
+
+<span class="tok-c">```bash
+curl -H "Authorization: Bearer $TOKEN" \
+  https://api.example.com/v1/notes
+```</span></pre>
+          <figcaption>Beispiel: Eine API-Dokumentation in TNotes, verknüpft mit dem Git-Branch „main“.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Funktionen ============ -->
+    <section class="section section--alt" id="funktionen" aria-labelledby="funktionen-title">
+      <div class="container">
+        <h2 id="funktionen-title">Funktionen</h2>
+        <p class="section__intro">Alles, was Sie für saubere technische Dokumentation brauchen – ohne Medienbrüche.</p>
+
+        <ul class="grid list-reset" role="list">
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4h16v16H4z"/><path d="M7 15V9l2.5 3L12 9v6M15 12l2 3 2-3M17 9v6"/></svg>
+            </span>
+            <h3>Markdown mit Live-Vorschau</h3>
+            <p class="card__text">Schreiben Sie in Markdown und sehen Sie das Ergebnis sofort – inklusive Tabellen, Diagrammen und Formeln.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 8v8M18 10c0 4-6 3-12 6"/></svg>
+            </span>
+            <h3>Git-Anbindung</h3>
+            <p class="card__text">Commit, Push, Pull und Branches direkt im Editor. Ihre Dokumentation liegt neben Ihrem Code im Repository.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </span>
+            <h3>Code-Notizen</h3>
+            <p class="card__text">Syntax-Highlighting für über 100 Sprachen und schnelle Snippets für wiederkehrende Code-Beispiele.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>
+            </span>
+            <h3>Volltextsuche</h3>
+            <p class="card__text">Finden Sie jede Notiz in Sekunden – über alle Repositories und Branches hinweg.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            </span>
+            <h3>Export</h3>
+            <p class="card__text">Exportieren Sie Ihre Dokumente als PDF, HTML oder statische Dokumentations-Website.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c2.8 0 5 2.2 5 5"/></svg>
+            </span>
+            <h3>Für Teams</h3>
+            <p class="card__text">Gemeinsame Arbeitsbereiche, Review-Workflows und zentrale Lizenzverwaltung für Unternehmen.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Zielgruppen ============ -->
+    <section class="section" aria-labelledby="zielgruppen-title">
+      <div class="container">
+        <h2 id="zielgruppen-title">Für wen ist TNotes?</h2>
+        <p class="section__intro">Entwickelt für Menschen, die technisch schreiben.</p>
+        <ul class="grid list-reset" role="list">
+          <li class="card"><h3>Softwareentwickler:innen</h3><p class="card__text">README, API-Doku und Architektur-Notizen direkt im Repository.</p></li>
+          <li class="card"><h3>Ingenieur:innen</h3><p class="card__text">Versionierte Spezifikationen und Projektdokumentation.</p></li>
+          <li class="card"><h3>Studierende</h3><p class="card__text">Mitschriften und Code-Notizen für Informatik und Technik – kostenlos.</p></li>
+          <li class="card"><h3>Technische Redakteur:innen</h3><p class="card__text">Docs-as-Code-Workflows ohne komplizierte Toolchain.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Preise / Shop ============ -->
+    <section class="section section--alt" id="preise" aria-labelledby="preise-title">
+      <div class="container">
+        <h2 id="preise-title">Preise</h2>
+        <p class="section__intro">Kostenlos für Einzelpersonen. Unternehmen erhalten erweiterte Funktionen und Support.</p>
+
+        <!-- Live-Region für Warenkorb-Meldungen (WCAG 4.1.3) -->
+        <div class="alert alert--success" role="status" data-cart-status></div>
+
+        <ul class="grid pricing list-reset" role="list">
+          <li class="card price-card">
+            <h3 id="plan-free">Free</h3>
+            <p class="price-card__price">0 €</p>
+            <p class="price-card__period">für immer kostenlos</p>
+            <ul class="price-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Markdown-Editor mit Vorschau</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Git-Anbindung (1 Repository)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Export als HTML</li>
+            </ul>
+            <button class="btn btn--secondary btn--block" type="button" data-add-to-cart="TNotes Free">
+              Free herunterladen
+            </button>
+          </li>
+
+          <li class="card price-card price-card--featured">
+            <span class="price-card__badge">Beliebt</span>
+            <h3 id="plan-pro">Pro</h3>
+            <p class="price-card__price">8 €</p>
+            <p class="price-card__period">pro Nutzer:in / Monat, zzgl. USt.</p>
+            <ul class="price-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Alles aus Free</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Unbegrenzte Repositories</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Export als PDF &amp; Doku-Website</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>E-Mail-Support</li>
+            </ul>
+            <button class="btn btn--primary btn--block" type="button" data-add-to-cart="TNotes Pro">
+              Pro in den Warenkorb
+            </button>
+          </li>
+
+          <li class="card price-card">
+            <h3 id="plan-business">Business</h3>
+            <p class="price-card__price">15 €</p>
+            <p class="price-card__period">pro Nutzer:in / Monat, zzgl. USt.</p>
+            <ul class="price-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Alles aus Pro</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Team-Arbeitsbereiche &amp; Reviews</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Zentrale Lizenzverwaltung</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true" focusable="false"><path d="M5 12l5 5 9-10"/></svg>Priorisierter Support</li>
+            </ul>
+            <button class="btn btn--secondary btn--block" type="button" data-add-to-cart="TNotes Business">
+              Business in den Warenkorb
+            </button>
+          </li>
+        </ul>
+
+        <p class="placeholder">Hinweis auf die Lizenzbedingungen beim Kauf (Aufgabe 4) – Link: <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" data-include="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+/* ==========================================================================
+   TNotes – Haupt-Stylesheet
+   Reihenfolge ist wichtig: Tokens → Fonts → Base → Layout → Komponenten.
+   Neue Komponenten am besten in components.css (oder eigene Datei + @import).
+   ========================================================================== */
+@import url("tokens.css");
+@import url("fonts.css");
+@import url("base.css");
+@import url("layout.css");
+@import url("components.css");

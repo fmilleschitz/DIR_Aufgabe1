@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Design Tokens – zentrale Stelle für Farben, Typografie, Abstände.
+   Alle Text-/Hintergrund-Kombinationen sind auf WCAG 2.2 AA geprüft
+   (siehe tools/contrast-check.py und DOKUMENTATION.md).
+   ========================================================================== */
+
+:root {
+  /* --- Farben: Grundflächen --- */
+  --color-bg: #ffffff;
+  --color-surface: #f4f6fb;          /* Abschnitts-Hintergrund */
+  --color-surface-accent: #eef0fd;   /* hervorgehobene Karten */
+  --color-dark: #151a26;             /* Footer */
+
+  /* --- Farben: Text --- */
+  --color-text: #1a1f2b;             /* 16.47:1 auf weiß */
+  --color-text-muted: #4a5568;       /* 7.53:1 auf weiß, 6.96:1 auf surface */
+  --color-text-on-dark: #e2e8f0;     /* 14.11:1 auf dark */
+  --color-text-on-dark-muted: #b6c0d4; /* 9.51:1 auf dark */
+
+  /* --- Farben: Marke / Interaktion --- */
+  --color-primary: #4338ca;          /* 7.9:1 auf weiß */
+  --color-primary-hover: #3730a3;    /* 9.93:1 mit weißem Text */
+  --color-on-primary: #ffffff;
+  --color-accent: #0f766e;           /* 5.47:1 auf weiß */
+  --color-link-on-dark: #c7d2fe;     /* 11.66:1 auf dark */
+
+  /* --- Farben: Rahmen --- */
+  --color-border-strong: #6b7280;    /* 4.83:1 – für Formularfelder (≥ 3:1 nötig) */
+  --color-border-subtle: #d9dee7;    /* nur dekorativ (Karten), nicht für Bedienelemente */
+
+  /* --- Farben: Status --- */
+  --color-error: #b91c1c;            /* 6.47:1 auf weiß */
+  --color-error-bg: #fef2f2;
+  --color-success: #166534;          /* 7.13:1 auf weiß */
+  --color-success-bg: #f0fdf4;
+
+  /* --- Fokus (WCAG 2.4.7 / 2.4.13) --- */
+  --focus-color: #4338ca;
+  --focus-color-on-dark: #a5b4fc;    /* 8.72:1 auf dark */
+  --focus-width: 3px;
+  --focus-offset: 2px;
+
+  /* --- Typografie ---
+     Systemschriften als Platzhalter. Für Aufgabe 2 (Urheberrecht) kann hier
+     eine lokal gehostete, lizenzierte Webfont eingetragen werden
+     (siehe css/fonts.css). */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+
+  --font-size-sm: 0.9375rem;   /* 15px */
+  --font-size-base: 1.0625rem; /* 17px */
+  --font-size-lg: 1.25rem;
+  --font-size-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --font-size-2xl: clamp(2rem, 1.5rem + 2.2vw, 3rem);
+
+  --line-height-base: 1.6;
+  --line-height-tight: 1.2;
+
+  /* --- Abstände & Formen --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-card: 0 1px 2px rgb(21 26 38 / 0.06), 0 4px 16px rgb(21 26 38 / 0.06);
+
+  --container-max: 72rem;
+  --content-max: 46rem;      /* angenehme Zeilenlänge für Fließtext */
+  --header-height: 4.5rem;   /* für scroll-padding (WCAG 2.4.11) */
+
+  /* Mindestgröße für Klickziele (WCAG 2.5.8: 24×24 px – wir nutzen 44 px) */
+  --target-min: 44px;
+}

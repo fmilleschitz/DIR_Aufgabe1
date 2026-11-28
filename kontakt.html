@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – TNotes</title>
+  <meta name="description" content="Kontaktieren Sie das Team von TNotes für Support, Vertrieb oder Feedback.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/site-config.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body data-page="kontakt">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header" data-include="header"></header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-header">
+      <div class="container">
+        <h1>Kontakt</h1>
+        <p class="page-header__lead">Fragen zu TNotes, Lizenzen für Ihr Team oder eine Barriere auf unserer Website? Schreiben Sie uns.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container grid">
+
+        <section aria-labelledby="formular-title">
+          <h2 id="formular-title">Kontaktformular</h2>
+          <p>Felder mit <span class="form__required" aria-hidden="true">*</span> sind Pflichtfelder.</p>
+
+          <!-- Erfolgsmeldung (Live-Region, WCAG 4.1.3) -->
+          <div class="alert alert--success" role="status" data-form-success></div>
+
+          <form class="form" action="#" method="post" data-validate novalidate>
+            <!-- Fehlerübersicht: wird bei Fehlern befüllt und fokussiert (WCAG 3.3.1) -->
+            <div class="alert alert--error" data-error-summary tabindex="-1" hidden></div>
+
+            <div class="form__field">
+              <label class="form__label" for="name">Name <span class="form__required" aria-hidden="true">*</span></label>
+              <!-- autocomplete-Attribute: WCAG 1.3.5 Identify Input Purpose -->
+              <input class="form__input" type="text" id="name" name="name" autocomplete="name" required>
+              <p class="form__error" id="name-error"></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="email">E-Mail-Adresse <span class="form__required" aria-hidden="true">*</span></label>
+              <span class="form__hint" id="email-hint">Wir antworten an diese Adresse.</span>
+              <input class="form__input" type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint" required>
+              <p class="form__error" id="email-error"></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="firma">Unternehmen (optional)</label>
+              <input class="form__input" type="text" id="firma" name="firma" autocomplete="organization">
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="betreff">Anliegen <span class="form__required" aria-hidden="true">*</span></label>
+              <select class="form__select" id="betreff" name="betreff" required>
+                <option value="">Bitte auswählen</option>
+                <option value="support">Technischer Support</option>
+                <option value="vertrieb">Lizenzen für Unternehmen</option>
+                <option value="barriere">Barriere auf der Website melden</option>
+                <option value="sonstiges">Sonstiges</option>
+              </select>
+              <p class="form__error" id="betreff-error"></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="nachricht">Nachricht <span class="form__required" aria-hidden="true">*</span></label>
+              <span class="form__hint" id="nachricht-hint">Mindestens 10 Zeichen.</span>
+              <textarea class="form__textarea" id="nachricht" name="nachricht" minlength="10" aria-describedby="nachricht-hint" required></textarea>
+              <p class="form__error" id="nachricht-error"></p>
+            </div>
+
+            <div class="form__field">
+              <div class="form__check">
+                <input type="checkbox" id="datenschutz" name="datenschutz" required
+                       data-error-required="Bitte bestätigen Sie, dass Sie die Datenschutzerklärung gelesen haben.">
+                <label for="datenschutz">
+                  Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.
+                  <span class="form__required" aria-hidden="true">*</span>
+                </label>
+              </div>
+              <p class="form__error" id="datenschutz-error"></p>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Nachricht senden</button>
+          </form>
+        </section>
+
+        <section aria-labelledby="direkt-title">
+          <h2 id="direkt-title">Direkter Kontakt</h2>
+          <p class="placeholder">Kontaktdaten des Unternehmens (Aufgabe 6).</p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-include="footer"></footer>
+
+  <script>
+    /* Anliegen per URL vorbelegen, z. B. kontakt.html?betreff=barriere
+       (Link "Barriere melden" auf der Barrierefreiheitsseite) */
+    (function () {
+      var param = new URLSearchParams(window.location.search).get("betreff");
+      var select = document.getElementById("betreff");
+      if (param && select && select.querySelector('option[value="' + CSS.escape(param) + '"]')) {
+        select.value = param;
+      }
+    })();
+  </script>
+</body>
+</html>

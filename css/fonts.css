@@ -1,0 +1,15 @@
+/* ==========================================================================
+   Webfonts – Platzhalter für Aufgabe 2 (Urheberrecht).
+   Schriften LOKAL hosten (assets/fonts/), nicht über externe CDNs laden
+   (relevant für Aufgabe 5 – Datenschutz). Lizenz in medien.html dokumentieren.
+
+   Beispiel:
+   @font-face {
+     font-family: "MeineSchrift";
+     src: url("../assets/fonts/meineschrift.woff2") format("woff2");
+     font-weight: 400 700;
+     font-style: normal;
+     font-display: swap;
+   }
+   Danach in tokens.css:  --font-sans: "MeineSchrift", system-ui, sans-serif;
+   ========================================================================== */

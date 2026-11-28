@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barrierefreiheitserklärung – TNotes</title>
+  <meta name="description" content="Erklärung zur Barrierefreiheit der Website von TNotes.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/site-config.js" defer></script>
+  <script src="js/layout.js" defer></script>
+</head>
+<body data-page="barrierefreiheit">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header" data-include="header"></header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-header">
+      <div class="container">
+        <h1>Barrierefreiheitserklärung</h1>
+        <p class="page-header__lead">Informationen zur Barrierefreiheit dieser Website.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container prose">
+
+        <!-- Inhaltsverzeichnis (WCAG 2.4.5 Multiple Ways) -->
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">Inhalt</h2>
+          <ol>
+            <li><a href="#geltungsbereich">Geltungsbereich</a></li>
+            <li><a href="#stand">Stand der Vereinbarkeit</a></li>
+            <li><a href="#nicht-barrierefrei">Nicht barrierefreie Inhalte</a></li>
+            <li><a href="#erstellung">Erstellung dieser Erklärung</a></li>
+            <li><a href="#feedback">Feedback und Kontakt</a></li>
+            <li><a href="#durchsetzung">Durchsetzungsverfahren</a></li>
+          </ol>
+        </nav>
+
+        <!-- Rechtliche Texte bewusst NICHT ausformuliert – nur Struktur. -->
+
+        <section aria-labelledby="geltungsbereich">
+          <h2 id="geltungsbereich">Geltungsbereich</h2>
+          <p class="placeholder">Für welche Website / welche Inhalte gilt diese Erklärung?</p>
+        </section>
+
+        <section aria-labelledby="stand">
+          <h2 id="stand">Stand der Vereinbarkeit</h2>
+          <p class="placeholder">Konformitätsstatus in Bezug auf WCAG 2.2 Level AA. Technische Grundlage: siehe DOKUMENTATION.md, Abschnitt „Umgesetzte WCAG-Maßnahmen“.</p>
+        </section>
+
+        <section aria-labelledby="nicht-barrierefrei">
+          <h2 id="nicht-barrierefrei">Nicht barrierefreie Inhalte</h2>
+          <p class="placeholder">Bekannte Einschränkungen und Begründung (z. B. Ergebnisse aus WAVE / axe DevTools).</p>
+        </section>
+
+        <section aria-labelledby="erstellung">
+          <h2 id="erstellung">Erstellung dieser Erklärung</h2>
+          <p class="placeholder">Datum der Erstellung, Prüfmethode (Selbstbewertung, Tools), letzte Überprüfung.</p>
+        </section>
+
+        <section aria-labelledby="feedback">
+          <h2 id="feedback">Feedback und Kontakt</h2>
+          <p class="placeholder">Kontaktmöglichkeit zur Meldung von Barrieren.</p>
+          <p><a class="btn btn--primary" href="kontakt.html?betreff=barriere">Barriere melden</a></p>
+        </section>
+
+        <section aria-labelledby="durchsetzung">
+          <h2 id="durchsetzung">Durchsetzungsverfahren</h2>
+          <p class="placeholder">Zuständige Stelle / Beschwerdeverfahren.</p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-include="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,246 @@
+/* ==========================================================================
+   Layout – Container, Header, Navigation, Footer, Abschnitte
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+}
+
+.content {
+  max-width: var(--content-max);
+}
+
+.section {
+  padding-block: var(--space-8);
+}
+
+.section--alt {
+  background: var(--color-surface);
+}
+
+.section__intro {
+  max-width: var(--content-max);
+  margin-bottom: var(--space-6);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+/* Responsive Raster – bricht ohne Media Queries um (Reflow, WCAG 1.4.10) */
+.grid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+/* --------------------------------------------------------------------------
+   Header
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgb(255 255 255 / 0.97);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--header-height);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target-min);
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--color-primary);
+}
+
+.brand__logo {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Hauptnavigation
+   -------------------------------------------------------------------------- */
+.nav-toggle {
+  display: none;
+}
+
+.main-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.main-nav__link:hover {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+/* Aktuelle Seite: nicht nur über Farbe, sondern auch Unterstrich (1.4.1) */
+.main-nav__link[aria-current="page"] {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.45em;
+}
+
+/* Mobile Navigation – nur wenn JS aktiv ist (Klasse .js auf <html>) */
+@media (max-width: 52rem) {
+  .js .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--target-min);
+    min-width: var(--target-min);
+    padding: var(--space-2) var(--space-3);
+    font: inherit;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 2px solid var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+  }
+
+  .js .nav-toggle:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
+  .nav-toggle__icon {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .js .main-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border-subtle);
+    box-shadow: var(--shadow-card);
+    max-height: calc(100vh - var(--header-height));
+    overflow-y: auto;
+  }
+
+  .js .main-nav[hidden] {
+    display: none;
+  }
+
+  .js .main-nav__list {
+    flex-direction: column;
+    padding: var(--space-3) var(--space-5) var(--space-5);
+  }
+
+  .js .main-nav__link {
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background: var(--color-dark);
+  color: var(--color-text-on-dark);
+  padding-block: var(--space-7) var(--space-5);
+  margin-top: auto;
+}
+
+.site-footer a {
+  color: var(--color-link-on-dark);
+}
+
+.site-footer a:hover {
+  color: #ffffff;
+}
+
+.site-footer :focus-visible {
+  outline-color: var(--focus-color-on-dark);
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+
+.site-footer__heading {
+  font-size: 1rem;
+  margin-bottom: var(--space-3);
+  color: #ffffff;
+}
+
+.site-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-footer__list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+}
+
+.site-footer__text {
+  color: var(--color-text-on-dark-muted);
+  font-size: var(--font-size-sm);
+}
+
+.site-footer__bottom {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid rgb(226 232 240 / 0.2);
+  color: var(--color-text-on-dark-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* --------------------------------------------------------------------------
+   Seitenkopf für Unterseiten
+   -------------------------------------------------------------------------- */
+.page-header {
+  background: var(--color-surface);
+  padding-block: var(--space-7);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.page-header__lead {
+  max-width: var(--content-max);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+  margin-bottom: 0;
+}

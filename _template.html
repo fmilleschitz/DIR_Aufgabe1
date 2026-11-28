@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--
+  VORLAGE FÜR NEUE SEITEN
+  1. Datei kopieren und umbenennen (z. B. faq.html)
+  2. Alle mit "TODO" markierten Stellen anpassen
+  3. Eintrag in js/site-config.js (mainNav / footerNav) ergänzen
+  Checkliste Barrierefreiheit: genau EIN <h1>, Überschriften ohne Sprünge
+  (h1 → h2 → h3), eindeutiger <title>, Bilder mit alt-Text.
+-->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TODO Seitentitel – TNotes</title>
+  <meta name="description" content="TODO Kurzbeschreibung der Seite">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/site-config.js" defer></script>
+  <script src="js/layout.js" defer></script>
+</head>
+<body data-page="TODO-seiten-id">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header" data-include="header"></header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-header">
+      <div class="container">
+        <h1>TODO Überschrift</h1>
+        <p class="page-header__lead">TODO Einleitungssatz</p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="abschnitt-1">
+      <div class="container prose">
+        <h2 id="abschnitt-1">TODO Abschnitt</h2>
+        <p class="placeholder">Inhalt folgt.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-include="footer"></footer>
+</body>
+</html>
