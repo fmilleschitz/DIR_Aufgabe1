@@ -41,11 +41,10 @@
   --focus-offset: 2px;
 
   /* --- Typografie ---
-     Systemschriften als Platzhalter. Für Aufgabe 2 (Urheberrecht) kann hier
-     eine lokal gehostete, lizenzierte Webfont eingetragen werden
-     (siehe css/fonts.css). */
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+     Lokal gehostete, lizenzierte Webfonts (SIL OFL 1.1, siehe css/fonts.css
+     und medien.html) mit System-Fallbacks. */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
 
   --font-size-sm: 0.9375rem;   /* 15px */
   --font-size-base: 1.0625rem; /* 17px */

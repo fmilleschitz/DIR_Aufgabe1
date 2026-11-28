@@ -11,6 +11,7 @@
   <script src="js/site-config.js" defer></script>
   <script src="js/layout.js" defer></script>
   <script src="js/shop.js" defer></script>
+  <script src="js/media.js" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -112,8 +113,179 @@ curl -H "Authorization: Bearer $TOKEN" \
       </div>
     </section>
 
+    <!-- ============ Einblick & Medien (Aufgabe 2 – Urheberrecht) ============ -->
+    <section class="section" id="einblick" aria-labelledby="einblick-title">
+      <div class="container">
+        <h2 id="einblick-title">Einblick &amp; Docs-as-Code-Workflow</h2>
+        <p class="section__intro">
+          Sehen und hören Sie, wie TNotes moderne Entwickler-Workflows unterstützt –
+          vom Arbeitsplatz über Split-Screen-Editing bis zu offenen Standards.
+        </p>
+
+        <!-- Bilder & Grafiken -->
+        <h3>Arbeitsplatz &amp; Workflow-Grafik</h3>
+        <div class="media-grid">
+          <figure class="media-figure">
+            <img class="media-figure__img"
+                 src="assets/img/workspace-code.jpg"
+                 alt="Nahaufnahme eines Laptops mit geöffnetem Code-Editor im Dunkelmodus und Syntax-Highlighting auf einem Schreibtisch"
+                 width="960" height="640" loading="lazy">
+            <figcaption class="media-figure__caption">
+              <strong>Entwicklung &amp; Dokumentation an einem Ort:</strong> Code und technische Notizen liegen im selben Repository.
+              <span class="media-credit">Foto: Negative Space (<a href="https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC0 1.0)</span>
+            </figcaption>
+          </figure>
+
+          <figure class="media-figure">
+            <img class="media-figure__diagram"
+                 src="assets/img/workflow-diagram.svg"
+                 alt="Dreistufiges Workflow-Diagramm: Schritt 1 Schreiben (Markdown-Editor, docs/api.md), Schritt 2 Versionieren (Git Commit und Push), Schritt 3 Exportieren (HTML, PDF oder Doku-Website)"
+                 width="840" height="220" loading="lazy">
+            <figcaption class="media-figure__caption">
+              <strong>Docs-as-Code in drei Schritten:</strong> Schreiben, per Git versionieren und direkt im Team veröffentlichen.
+              <span class="media-credit">Grafik: TNotes GmbH (Eigenwerk)</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Animation mit WCAG 2.2.2 Pause-Steuerung -->
+        <div class="sync-demo" id="git-sync-animation" role="region" aria-label="Animierte Statusanzeige der Git-Synchronisation">
+          <div class="sync-demo__status">
+            <span class="sync-demo__indicator" aria-hidden="true"></span>
+            <span>git sync · Branch <strong>main</strong> · docs/api.md</span>
+          </div>
+          <div class="sync-demo__track" aria-hidden="true">
+            <div class="sync-demo__bar"></div>
+          </div>
+          <button class="btn btn--secondary" type="button" data-animation-toggle="git-sync-animation" aria-pressed="false">
+            Animation pausieren
+          </button>
+        </div>
+
+        <!-- Video mit WebVTT-Untertiteln & Transkript (WCAG 1.2.1 / 1.2.2 / 1.2.3 / 1.4.2) -->
+        <h3>Split-Screen-Editor in Aktion (Video)</h3>
+        <figure class="media-figure" style="margin-bottom: var(--space-6);">
+          <video class="media-figure__video"
+                 controls
+                 preload="metadata"
+                 poster="assets/video/split-editor-demo-poster.jpg"
+                 width="1280" height="720">
+            <source src="assets/video/split-editor-demo.webm" type="video/webm">
+            <track kind="captions" src="assets/video/split-editor-demo-de.vtt" srclang="de" label="Deutsch" default>
+            Ihr Browser unterstützt das HTML5-Videoelement nicht. Sie können die
+            <a href="assets/video/split-editor-demo.webm">Videodatei (WebM, 640 KB) herunterladen</a>.
+          </video>
+          <figcaption class="media-figure__caption">
+            <strong>Beispiel einer Split-Screen-Bearbeitung:</strong> Links wird der Quelltext bearbeitet, rechts aktualisiert sich unmittelbar die formatierte Vorschau (stummes Bildschirmvideo, 37 Sekunden, mit deutschen Untertiteln).
+            <span class="media-credit">Video &amp; Vorschaubild: „Split Editor Demo“ von JiyuSoftware (<a href="https://commons.wikimedia.org/wiki/File:Split_Editor_Demo.webm" target="_blank" rel="noopener">Wikimedia Commons</a>), Lizenz: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a> (unverändert).</span>
+
+            <details class="transcript">
+              <summary>Videobeschreibung &amp; Transkript einblenden</summary>
+              <div class="transcript__body">
+                <p><strong>Hinweis:</strong> Das Video enthält keine Tonspur. Es zeigt eine 37-sekündige Bildschirmaufnahme eines zweispaltigen Editors:</p>
+                <ol>
+                  <li><strong>00:00 – 00:06:</strong> Eine Dokumentationsseite wird im Split-Screen-Modus geöffnet – links erscheint der strukturierte Quelltext, rechts die gerenderte Vorschau.</li>
+                  <li><strong>00:06 – 00:22:</strong> Im linken Eingabefenster werden Absätze, Überschriften und Aufzählungslisten editiert; die rechte Vorschau übernimmt die Formatierungen in Echtzeit.</li>
+                  <li><strong>00:22 – 00:37:</strong> Das Dokument wird im zweispaltigen Layout auf Struktur und Lesbarkeit geprüft und zum Speichern vorbereitet.</li>
+                </ol>
+              </div>
+            </details>
+          </figcaption>
+        </figure>
+
+        <!-- Musik & Soundeffekte (kein Autoplay, mit Textbeschreibung) -->
+        <h3>Audio: Benachrichtigungston &amp; Demo-Musik</h3>
+        <div class="media-grid">
+          <article class="card">
+            <h4>UI-Bestätigungston (Soundeffekt)</h4>
+            <p class="card__text">
+              Kurzer, dezenter Bestätigungston (0,4 Sekunden), wie er optional nach einem erfolgreichen Git-Commit oder Export abgespielt werden kann.
+            </p>
+            <audio class="audio-player" controls preload="metadata" aria-label="Vorschau des UI-Bestätigungstons">
+              <source src="assets/audio/success-click.wav" type="audio/wav">
+              Ihr Browser unterstützt das HTML5-Audioelement nicht. <a href="assets/audio/success-click.wav">Soundeffekt herunterladen (WAV)</a>.
+            </audio>
+            <p class="media-credit">
+              Sound: „Success click sound“ von Versatile Virtuoso (<a href="https://commons.wikimedia.org/wiki/File:Success_click_sound.wav" target="_blank" rel="noopener">Wikimedia Commons</a>),
+              Lizenz: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+            </p>
+            <details class="transcript">
+              <summary>Audiobeschreibung einblenden</summary>
+              <div class="transcript__body">
+                <p>Kurzes, helles Klick- und Bestätigungsgeräusch ohne Sprache (Dauer: 0,39 Sekunden) zur akustischen Rückmeldung einer abgeschlossenen Aktion.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="card">
+            <h4>Produkt-Demo-Hintergrundmusik (Musik)</h4>
+            <p class="card__text">
+              Ruhiger, instrumentaler Loop (36 Sekunden) für Produktpräsentationen und Onboarding-Clips – frei kommerziell lizenziert gegen Namensnennung.
+            </p>
+            <audio class="audio-player" controls preload="metadata" aria-label="Vorschau der Produkt-Demo-Hintergrundmusik">
+              <source src="assets/audio/demo-background-loop.mp3" type="audio/mpeg">
+              Ihr Browser unterstützt das HTML5-Audioelement nicht. <a href="assets/audio/demo-background-loop.mp3">Audiodatei herunterladen (MP3)</a>.
+            </audio>
+            <p class="media-credit">
+              Musik: „Slow Ska Game Loop“ (ISRC USUAN1100838) von Kevin MacLeod (incompetech.com, via <a href="https://commons.wikimedia.org/wiki/File:Slow_Ska_Game_Loop_(ISRC_USUAN1100838).mp3" target="_blank" rel="noopener">Wikimedia Commons</a>),
+              Lizenz: <a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">CC BY 3.0</a>.
+            </p>
+            <details class="transcript">
+              <summary>Audiobeschreibung einblenden</summary>
+              <div class="transcript__body">
+                <p>Reines Instrumentalstück ohne Gesang oder Sprachanteil (Dauer: 36 Sekunden). Entspannter, rhythmischer Loop im moderaten Tempo mit freundlicher Grundstimmung.</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <!-- Offene Standards: SVGs + Fachzitat (Texte / § 42f UrhG) -->
+        <h3>Offene Standards: Markdown &amp; Git</h3>
+        <div class="tech-grid">
+          <div class="card tech-badge">
+            <img class="tech-badge__img" src="assets/img/markdown-mark.svg" alt="Offizielles Markdown-Symbol (Buchstabe M mit Pfeil nach unten)" width="208" height="128" loading="lazy">
+            <div>
+              <h4>Markdown als Klartext</h4>
+              <p class="card__text">Ihre Dokumente bleiben dauerhaft lesbar – ganz ohne proprietären Vendor-Lock-in.</p>
+              <span class="media-credit">Grafik: Dustin Curtis (<a href="https://commons.wikimedia.org/wiki/File:Markdown-mark-solid.svg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC0 1.0)</span>
+            </div>
+          </div>
+
+          <div class="card tech-badge">
+            <img class="tech-badge__img" src="assets/img/git-icon.svg" alt="Git-Logo (orangefarbene Raute mit Verzweigungssymbol)" width="123" height="123" loading="lazy">
+            <div>
+              <h4>Native Git-Versionskontrolle</h4>
+              <p class="card__text">Jede Änderung an Ihrer Dokumentation ist nachvollziehbar, reviewbar und reproduzierbar.</p>
+              <span class="media-credit">Grafik: Jason Long (<a href="https://commons.wikimedia.org/wiki/File:Git_Icon.svg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">CC BY 3.0</a>)</span>
+            </div>
+          </div>
+        </div>
+
+        <p>
+          TNotes folgt der ursprünglichen Leitidee von Markdown: Technische Dokumentation soll bereits im reinen
+          Quelltext – also direkt im Git-Diff oder Terminal – mühelos lesbar sein, wie Markdown-Erfinder John Gruber
+          bereits bei der Vorstellung der Syntax formulierte:
+        </p>
+        <figure class="quote-card">
+          <blockquote class="quote-card__text" lang="en" cite="https://daringfireball.net/projects/markdown/syntax#philosophy">
+            “A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions.”
+          </blockquote>
+          <figcaption class="quote-card__cite">
+            — John Gruber, <cite lang="en">Markdown: Syntax – Philosophy</cite> (2004),
+            <a href="https://daringfireball.net/projects/markdown/syntax#philosophy" target="_blank" rel="noopener">daringfireball.net</a>
+            (Fachzitat gemäß § 42f UrhG).
+          </figcaption>
+        </figure>
+
+        <p style="margin-top: var(--space-5); margin-bottom: 0;">
+          Eine vollständige Übersicht über alle verwendeten Bilder, Grafiken, Videos, Audiodateien, lokal gehosteten
+          Schriftarten und Texte finden Sie auf unserer Seite <a href="medien.html">Medien &amp; Quellen</a>.
+        </p>
+      </div>
+    </section>
+
     <!-- ============ Zielgruppen ============ -->
-    <section class="section" aria-labelledby="zielgruppen-title">
+    <section class="section section--alt" aria-labelledby="zielgruppen-title">
       <div class="container">
         <h2 id="zielgruppen-title">Für wen ist TNotes?</h2>
         <p class="section__intro">Entwickelt für Menschen, die technisch schreiben.</p>
@@ -127,7 +299,7 @@ curl -H "Authorization: Bearer $TOKEN" \
     </section>
 
     <!-- ============ Preise / Shop ============ -->
-    <section class="section section--alt" id="preise" aria-labelledby="preise-title">
+    <section class="section" id="preise" aria-labelledby="preise-title">
       <div class="container">
         <h2 id="preise-title">Preise</h2>
         <p class="section__intro">Kostenlos für Einzelpersonen. Unternehmen erhalten erweiterte Funktionen und Support.</p>

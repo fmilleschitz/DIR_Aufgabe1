@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Medien & Quellen – TNotes</title>
-  <meta name="description" content="Urheberrechtshinweise und Lizenzen aller auf dieser Website verwendeten Medien.">
+  <title>Medien &amp; Quellen – TNotes</title>
+  <meta name="description" content="Urheberrechtshinweise, Quellenangaben, Lizenzen und geklärte Verwertungsrechte aller auf dieser Website verwendeten Medien.">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/main.css">
   <script>document.documentElement.classList.add("js");</script>
@@ -19,36 +19,391 @@
     <div class="page-header">
       <div class="container">
         <h1>Medien &amp; Quellen</h1>
-        <p class="page-header__lead">Urheberrechtshinweise und Lizenzen der verwendeten Medien.</p>
+        <p class="page-header__lead">
+          Vollständige Urheberrechtshinweise, Lizenzen und Prüfung der kommerziellen Verwertungsrechte
+          für alle auf der TNotes-Website eingesetzten Medien.
+        </p>
       </div>
     </div>
 
     <div class="section">
-      <div class="container prose">
-        <!-- Aufgabe 2 – Urheberrecht – Inhalte bewusst noch nicht ausformuliert. -->
-        <section aria-labelledby="medienliste">
-          <h2 id="medienliste">Verwendete Medien</h2>
-          <p class="placeholder">Für jedes Medium (Bilder, Grafiken, Videos, Sounds, Schriftarten, Texte) eine Zeile ergänzen.</p>
+      <div class="container">
+
+        <div class="prose">
+          <!-- Inhaltsverzeichnis (WCAG 2.4.5 Multiple Ways) -->
+          <nav class="toc" aria-labelledby="toc-title">
+            <h2 id="toc-title">Inhalt</h2>
+            <ol>
+              <li><a href="#grundsaetze">Grundsätze zur Rechteklärung</a></li>
+              <li><a href="#medienliste">Übersicht aller verwendeten Medien</a></li>
+              <li><a href="#verwertungsrechte">Sicherstellung der Verwertungsrechte nach Medienart</a></li>
+              <li><a href="#hinweise">Rechtliche Hinweise zu Lizenzen, Zitatrecht und Marken</a></li>
+            </ol>
+          </nav>
+
+          <section aria-labelledby="grundsaetze">
+            <h2 id="grundsaetze">Grundsätze zur Rechteklärung</h2>
+            <p>
+              Da diese Website den kommerziellen Webshop der <strong>TNotes GmbH</strong> (Sitz in Wien) darstellt,
+              wird jedes eingesetzte Medium vor der Einbindung urheberrechtlich geprüft. Es kommen ausschließlich
+              Medien zum Einsatz, deren <strong>Verwertungsrechte</strong> (insbesondere Vervielfältigung gemäß § 15 öUrhG
+              und öffentliche Zurverfügungstellung gemäß § 18a öUrhG) für eine kommerzielle Nutzung eindeutig geklärt sind:
+            </p>
+            <ul>
+              <li><strong>Eigenwerke</strong> der TNotes GmbH (§ 10, §§ 14 ff. öUrhG),</li>
+              <li><strong>Gemeinfreie / CC0-Werke</strong> (CC0 1.0 Universal Public Domain Dedication),</li>
+              <li><strong>Kommerziell nutzbare Creative-Commons-Lizenzen</strong> (CC BY 3.0, CC BY-SA 4.0 – ausdrücklich <em>ohne</em> NC-Einschränkung „Non-Commercial“),</li>
+              <li><strong>Lokal gehostete Open-Source-Schriftarten</strong> unter der SIL Open Font License 1.1 (OFL-1.1),</li>
+              <li><strong>Gesetzliche Schrankenbestimmungen</strong> (Fachzitat mit Belegfunktion gemäß § 42f Abs. 1 Z 1 öUrhG).</li>
+            </ul>
+            <p>
+              Bei allen lizenzpflichtigen Drittwerken werden die Anforderungen nach der <strong>TASL-Regel</strong>
+              (<em>Title, Author, Source, License</em>) sowie eventuelle Änderungshinweise sowohl im Kontext der Einbindung
+              als auch zentral in der nachstehenden Tabelle ausgewiesen.
+            </p>
+          </section>
+        </div>
+
+        <!-- Vollständige Medientabelle über die gesamte Containerbreite -->
+        <section aria-labelledby="medienliste" style="margin-top: var(--space-7);">
+          <h2 id="medienliste">Übersicht aller verwendeten Medien</h2>
+          <p class="prose">
+            Die folgende Tabelle listet sämtliche auf dieser Website eingebundenen Bilder, Grafiken, Videos,
+            Animationen, Audiodateien, Schriftarten und Texte lückenlos auf.
+          </p>
+
           <div class="table-wrapper" role="region" aria-labelledby="medienliste" tabindex="0">
             <table>
-              <caption class="visually-hidden">Verwendete Medien mit Urheber und Lizenz</caption>
+              <caption class="visually-hidden">Vollständige Liste aller verwendeten Medien mit Medientyp, Urheber:in, Lizenz, Quelle und Einsatzort</caption>
               <thead>
                 <tr>
-                  <th scope="col">Medium</th>
-                  <th scope="col">Typ</th>
+                  <th scope="col">Medium &amp; Datei</th>
+                  <th scope="col">Kategorie / Typ</th>
                   <th scope="col">Urheber:in</th>
-                  <th scope="col">Lizenz</th>
-                  <th scope="col">Quelle</th>
+                  <th scope="col">Lizenz &amp; Rechtebasis</th>
+                  <th scope="col">Quelle &amp; Änderungen</th>
                   <th scope="col">Verwendet auf</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Logo TNotes</td><td>Grafik (SVG)</td><td>TODO</td><td>TODO</td><td>TODO</td><td>Alle Seiten</td></tr>
-                <tr><td>Icons</td><td>Grafik (Inline-SVG)</td><td>TODO</td><td>TODO</td><td>TODO</td><td>Startseite</td></tr>
+                <tr>
+                  <td>
+                    <strong>Laptop Programmcode</strong><br>
+                    <code>assets/img/workspace-code.jpg</code>
+                  </td>
+                  <td>Bild (Foto, JPEG, 960×640)</td>
+                  <td>Negative Space</td>
+                  <td>
+                    <span class="badge-license">CC0 1.0</span><br>
+                    <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de" target="_blank" rel="noopener">Lizenztext</a>
+                  </td>
+                  <td>
+                    <a href="https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>
+                    (ursprünglich Pexels). Skalierte 960px-Webversion; keine Personen abgebildet.
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Markdown-Mark (Solid)</strong><br>
+                    <code>assets/img/markdown-mark.svg</code>
+                  </td>
+                  <td>Grafik (Vektor, SVG)</td>
+                  <td>Dustin Curtis</td>
+                  <td>
+                    <span class="badge-license">CC0 1.0</span><br>
+                    <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de" target="_blank" rel="noopener">Lizenztext</a>
+                  </td>
+                  <td>
+                    <a href="https://commons.wikimedia.org/wiki/File:Markdown-mark-solid.svg" target="_blank" rel="noopener">Wikimedia Commons</a>
+                    (Original: GitHub <code>dcurtis/markdown-mark</code>). Unverändert übernommen.
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Git Icon</strong><br>
+                    <code>assets/img/git-icon.svg</code>
+                  </td>
+                  <td>Grafik (Vektor, SVG)</td>
+                  <td>Jason Long</td>
+                  <td>
+                    <span class="badge-license">CC BY 3.0</span><br>
+                    <a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">Lizenztext</a>
+                  </td>
+                  <td>
+                    <a href="https://commons.wikimedia.org/wiki/File:Git_Icon.svg" target="_blank" rel="noopener">Wikimedia Commons</a>
+                    (Original: <code>git-scm.com/downloads/logos</code>). Unverändert; nominative Nutzung zur Beschreibung der Git-Anbindung.
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Docs-as-Code Workflow-Diagramm</strong><br>
+                    <code>assets/img/workflow-diagram.svg</code>
+                  </td>
+                  <td>Grafik (Vektor, SVG)</td>
+                  <td>TNotes GmbH</td>
+                  <td>
+                    <span class="badge-license">Eigenwerk</span><br>
+                    Alle Rechte vorbehalten
+                  </td>
+                  <td>Eigene Erstellung (§ 10, §§ 14 ff. öUrhG) für den TNotes Webshop.</td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Logo TNotes &amp; Favicon</strong><br>
+                    <code>assets/img/logo.svg</code>, <code>js/layout.js</code>
+                  </td>
+                  <td>Grafik (SVG / Inline-SVG)</td>
+                  <td>TNotes GmbH</td>
+                  <td>
+                    <span class="badge-license">Eigenwerk</span><br>
+                    Alle Rechte vorbehalten
+                  </td>
+                  <td>Eigene Erstellung (Platzhalter-Logo bis zur Markenausarbeitung in Aufgabe 3).</td>
+                  <td>Alle Seiten (Favicon &amp; Header)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>UI- &amp; Funktions-Icons</strong><br>
+                    Inline-SVGs in <code>index.html</code> &amp; <code>js/layout.js</code>
+                  </td>
+                  <td>Grafik (Inline-SVG)</td>
+                  <td>TNotes GmbH</td>
+                  <td>
+                    <span class="badge-license">Eigenwerk</span><br>
+                    Alle Rechte vorbehalten
+                  </td>
+                  <td>Eigene Erstellung (Funktions-Symbole, Preis-Häkchen, Menü-Icon).</td>
+                  <td>Startseite &amp; alle Seiten (Navigation)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Split Editor Demo (Video &amp; Poster)</strong><br>
+                    <code>assets/video/split-editor-demo.webm</code><br>
+                    <code>assets/video/split-editor-demo-poster.jpg</code>
+                  </td>
+                  <td>Video (WebM, 1280×720, 37 s) &amp; Vorschaubild (JPEG)</td>
+                  <td>JiyuSoftware</td>
+                  <td>
+                    <span class="badge-license">CC BY-SA 4.0</span><br>
+                    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">Lizenztext</a>
+                  </td>
+                  <td>
+                    <a href="https://commons.wikimedia.org/wiki/File:Split_Editor_Demo.webm" target="_blank" rel="noopener">Wikimedia Commons</a>.
+                    Unveränderte Einbindung im Sammelwerk; separate deutsche WebVTT-Untertitel (Eigenwerk).
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Git-Sync-Statusanimation</strong><br>
+                    CSS-Keyframes in <code>css/components.css</code> &amp; <code>js/media.js</code>
+                  </td>
+                  <td>Animation (CSS-Animation)</td>
+                  <td>TNotes GmbH</td>
+                  <td>
+                    <span class="badge-license">Eigenwerk</span><br>
+                    Alle Rechte vorbehalten
+                  </td>
+                  <td>Eigene Entwicklung. Respektiert <code>prefers-reduced-motion</code> und ist per Button pausierbar (WCAG 2.2.2).</td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Slow Ska Game Loop (ISRC USUAN1100838)</strong><br>
+                    <code>assets/audio/demo-background-loop.mp3</code>
+                  </td>
+                  <td>Musik (Audio, MP3, 36 s)</td>
+                  <td>Kevin MacLeod (<span lang="en">incompetech.com</span>)</td>
+                  <td>
+                    <span class="badge-license">CC BY 3.0</span><br>
+                    <a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">Lizenztext</a>
+                  </td>
+                  <td>
+                    <a href="https://commons.wikimedia.org/wiki/File:Slow_Ska_Game_Loop_(ISRC_USUAN1100838).mp3" target="_blank" rel="noopener">Wikimedia Commons</a>.
+                    Unverändert eingebunden; Wiedergabe nur auf Nutzeraktion (kein Autoplay).
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Success click sound</strong><br>
+                    <code>assets/audio/success-click.wav</code>
+                  </td>
+                  <td>Soundeffekt (Audio, WAV, 0,4 s)</td>
+                  <td>Versatile Virtuoso</td>
+                  <td>
+                    <span class="badge-license">CC BY-SA 4.0</span><br>
+                    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">Lizenztext</a>
+                  </td>
+                  <td>
+                    <a href="https://commons.wikimedia.org/wiki/File:Success_click_sound.wav" target="_blank" rel="noopener">Wikimedia Commons</a>.
+                    Unverändert eingebunden; Wiedergabe nur auf Nutzeraktion.
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Inter (Schnitte 400–800)</strong><br>
+                    <code>assets/fonts/inter-*.woff2</code>
+                  </td>
+                  <td>Schriftart (Webfont, WOFF2, lokal gehostet)</td>
+                  <td>Rasmus Andersson (<span lang="en">The Inter Project Authors</span>)</td>
+                  <td>
+                    <span class="badge-license">SIL OFL 1.1</span><br>
+                    <a href="assets/fonts/Inter-OFL.txt">Lizenzdatei (OFL)</a>
+                  </td>
+                  <td>
+                    <a href="https://rsms.me/inter/" target="_blank" rel="noopener">rsms.me/inter</a> /
+                    <code>@fontsource/inter</code> (v5.1.0). Lokal gehostet ohne externes CDN.
+                  </td>
+                  <td>Alle Seiten (Fließtext &amp; Überschriften)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>JetBrains Mono (Schnitte 400 &amp; 700)</strong><br>
+                    <code>assets/fonts/jetbrains-mono-*.woff2</code>
+                  </td>
+                  <td>Schriftart (Monospace-Webfont, WOFF2, lokal gehostet)</td>
+                  <td>JetBrains s.r.o. (<span lang="en">The JetBrains Mono Project Authors</span>)</td>
+                  <td>
+                    <span class="badge-license">SIL OFL 1.1</span><br>
+                    <a href="assets/fonts/JetBrainsMono-OFL.txt">Lizenzdatei (OFL)</a>
+                  </td>
+                  <td>
+                    <a href="https://www.jetbrains.com/lp/mono/" target="_blank" rel="noopener">jetbrains.com/lp/mono</a> /
+                    <code>@fontsource/jetbrains-mono</code> (v5.1.0). Lokal gehostet ohne externes CDN.
+                  </td>
+                  <td>Alle Seiten (Code-Vorschau, Dateipfade)</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Website-Texte, Untertitel &amp; Transkripte</strong><br>
+                    HTML-Seiten &amp; <code>assets/video/split-editor-demo-de.vtt</code>
+                  </td>
+                  <td>Texte (Copy, UI, WebVTT, Transkripte)</td>
+                  <td>TNotes GmbH</td>
+                  <td>
+                    <span class="badge-license">Eigenwerk</span><br>
+                    Alle Rechte vorbehalten
+                  </td>
+                  <td>Eigene Erstellung für den TNotes Webshop (§ 10, §§ 14 ff. öUrhG).</td>
+                  <td>Alle Seiten</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <strong>Fachzitat zur Markdown-Philosophie</strong><br>
+                    Zitatblock auf <code>index.html</code>
+                  </td>
+                  <td>Text (Fremdtext / Kleinzitat, Englisch)</td>
+                  <td>John Gruber</td>
+                  <td>
+                    <span class="badge-license">Zitatrecht</span><br>
+                    § 42f Abs. 1 Z 1 öUrhG
+                  </td>
+                  <td>
+                    <a href="https://daringfireball.net/projects/markdown/syntax#philosophy" target="_blank" rel="noopener">daringfireball.net/projects/markdown/syntax</a>
+                    (2004). Unveränderte Wiedergabe im fachlichen Belegkontext mit vollständiger Quellenangabe.
+                  </td>
+                  <td>Startseite (<code>index.html</code>)</td>
+                </tr>
               </tbody>
             </table>
           </div>
         </section>
+
+        <div class="prose">
+          <section aria-labelledby="verwertungsrechte">
+            <h2 id="verwertungsrechte">Sicherstellung der Verwertungsrechte nach Medienart</h2>
+
+            <h3>1. Bilder und Grafiken</h3>
+            <p>
+              Für fremde Fotos und Symbole wurden ausschließlich Dateien von Wikimedia Commons gewählt, deren
+              Lizenz eine kommerzielle Verwertung ausdrücklich zulässt (CC0 1.0 und CC BY 3.0). Um Verletzungen
+              des <strong>Rechts am eigenen Bild (§ 78 öUrhG)</strong> auszuschließen, zeigen die ausgewählten Fotos
+              bewusst keine identifizierbaren Personen. Das TNotes-Logo, die UI-Icons sowie das Docs-as-Code-Diagramm
+              sind Eigenwerke der TNotes GmbH.
+            </p>
+
+            <h3>2. Videos und Animationen</h3>
+            <p>
+              Das eingebundene Split-Screen-Demo-Video steht unter <strong>CC BY-SA 4.0</strong> und erlaubt die
+              kommerzielle Vervielfältigung und öffentliche Zurverfügungstellung gegen Namensnennung, Quellen- und
+              Lizenzangabe. Da das Video unverändert eingebettet wird (und die Website als <em>Sammelwerk</em> im Sinne
+              von Abschnitt 1 lit. b der CC-BY-SA-4.0-Lizenz gilt), löst die Einbindung keinen ShareAlike-Zwang für
+              die übrigen Inhalte des Webshops aus. Die CSS-Synchronisationsanimation ist ein Eigenwerk.
+            </p>
+
+            <h3>3. Musik und Soundeffekte</h3>
+            <p>
+              Sowohl der Instrumental-Loop (<strong>CC BY 3.0</strong>, Kevin MacLeod) als auch der UI-Bestätigungston
+              (<strong>CC BY-SA 4.0</strong>, Versatile Virtuoso) wurden hinsichtlich Urheberrecht und fehlender
+              Verwertungsgesellschaften-Bindung (kein AKM-/GEMA-Repertoire) geprüft. Beide Dateien sind kommerziell
+              nutzbar und werden unverändert gegen vollständige TASL-Namensnennung bereitgestellt.
+            </p>
+
+            <h3>4. Schriftarten (Webfonts)</h3>
+            <p>
+              Die Schriftarten <strong>Inter</strong> und <strong>JetBrains Mono</strong> stehen unter der
+              <strong>SIL Open Font License 1.1 (OFL-1.1)</strong>. Diese gestattet ausdrücklich die kostenlose
+              kommerzielle Nutzung sowie die Web-Einbettung per <code>@font-face</code>, sofern die Schriftdateien
+              nicht eigenständig verkauft werden und der Copyright- sowie Lizenzhinweis erhalten bleibt (beide
+              OFL-Lizenzdateien sind lokal unter <code>assets/fonts/</code> abgelegt und oben verlinkt). Durch das
+              <strong>lokale Hosting</strong> der WOFF2-Dateien findet zudem keine datenschutzrechtlich bedenkliche
+              Verbindung zu externen Font-CDNs statt.
+            </p>
+
+            <h3>5. Texte</h3>
+            <p>
+              Sämtliche Produktbeschreibungen, Benutzeroberflächen-Texte, Untertitel und Transkripte wurden eigens
+              verfasst (Eigenwerk der TNotes GmbH). Der einzige eingebundene Fremdtext – ein Satz von John Gruber
+              zur Lesbarkeit von Markdown – stützt sich auf das gesetzliche <strong>Zitatrecht (§ 42f Abs. 1 Z 1 öUrhG)</strong>:
+              Er erfüllt eine konkrete Belegfunktion für das Produktkonzept von TNotes, ist dem Umfang nach auf das
+              erforderliche Maß beschränkt, als Zitat gekennzeichnet (<code>&lt;blockquote&gt;</code>), unverändert
+              wiedergegeben und mit Urheber- sowie Quellenangabe versehen.
+            </p>
+          </section>
+
+          <section aria-labelledby="hinweise">
+            <h2 id="hinweise">Rechtliche Hinweise zu Lizenzen, Zitatrecht und Marken</h2>
+            <ul>
+              <li>
+                <strong>Keine NC-Lizenzen im Webshop:</strong> Medien unter Creative-Commons-Lizenzen mit dem Zusatz
+                <em>NC (NonCommercial)</em> werden auf dieser Website grundsätzlich nicht verwendet, da ein
+                Unternehmens-Webshop eine kommerzielle Nutzung darstellt.
+              </li>
+              <li>
+                <strong>Abgrenzung zum Markenrecht (Git-Icon):</strong> Die Creative-Commons-Lizenz (CC BY 3.0) des
+                Git-Icons von Jason Long betrifft ausschließlich das Urheberrecht. Die Marke „Git“ ist eine
+                eingetragene Marke der Software Freedom Conservancy; die Darstellung erfolgt hier ausschließlich
+                beschreibend (nominativ) zum Hinweis auf die technische Git-Integration von TNotes.
+              </li>
+              <li>
+                <strong>Barrierefreiheit der Medien (WCAG 2.2 AA):</strong> Alle informativen Bilder verfügen über
+                Alternativtexte (1.1.1), das Video über deutsche WebVTT-Untertitel und eine Videobeschreibung
+                (1.2.2 / 1.2.3), Audiodateien über Textbeschreibungen ohne automatische Wiedergabe (1.2.1 / 1.4.2)
+                und die CSS-Animation über eine Pause-Funktion sowie <code>prefers-reduced-motion</code>-Unterstützung
+                (2.2.2).
+              </li>
+            </ul>
+          </section>
+        </div>
 
       </div>
     </div>

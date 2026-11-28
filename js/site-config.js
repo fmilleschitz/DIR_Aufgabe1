@@ -29,9 +29,10 @@ window.SITE = {
     {
       heading: "Produkt",
       links: [
-        { id: "home",  label: "Funktionen", href: "index.html#funktionen" },
-        { id: "home",  label: "Preise",     href: "index.html#preise" },
-        { id: "about", label: "Über uns",   href: "about.html" }
+        { id: "home",  label: "Funktionen",        href: "index.html#funktionen" },
+        { id: "home",  label: "Einblick & Medien", href: "index.html#einblick" },
+        { id: "home",  label: "Preise",            href: "index.html#preise" },
+        { id: "about", label: "Über uns",          href: "about.html" }
       ]
     },
     {

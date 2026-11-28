@@ -448,3 +448,241 @@ thead th {
   background: var(--color-surface);
   border-bottom: 2px solid var(--color-border-strong);
 }
+
+/* --------------------------------------------------------------------------
+   Medien-Komponenten (Aufgabe 2 – Urheberrecht, WCAG 1.1.1 / 1.2.x / 2.2.2)
+   -------------------------------------------------------------------------- */
+.media-grid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  margin-bottom: var(--space-6);
+}
+
+.media-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.media-figure__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.media-figure__video {
+  display: block;
+  width: 100%;
+  background: var(--color-dark);
+}
+
+.media-figure__diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: var(--space-4);
+  background: var(--color-surface);
+}
+
+.media-figure__caption {
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--color-border-subtle);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.media-figure__caption strong {
+  color: var(--color-text);
+}
+
+.media-credit {
+  display: block;
+  margin-top: var(--space-1);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.audio-player {
+  display: block;
+  width: 100%;
+  margin-block: var(--space-3) var(--space-4);
+}
+
+/* Transkripte & Videobeschreibungen (WCAG 1.2.1 / 1.2.3) */
+.transcript {
+  margin-top: var(--space-3);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+
+.transcript summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-4);
+  font-weight: 600;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.transcript summary:hover {
+  color: var(--color-primary-hover);
+  background: var(--color-surface-accent);
+}
+
+.transcript__body {
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  border-top: 1px solid var(--color-border-subtle);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.transcript__body > :last-child {
+  margin-bottom: 0;
+}
+
+/* Technologie-Logos (Markdown & Git) + Fachzitat */
+.tech-grid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  align-items: start;
+  margin-bottom: var(--space-6);
+}
+
+.tech-badge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.tech-badge__img {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.quote-card {
+  margin: 0;
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border-left: 4px solid var(--color-primary);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.quote-card__text {
+  font-size: var(--font-size-lg);
+  font-style: italic;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.quote-card__cite {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* Animierte Git-Sync-Statusleiste mit Pause-Steuerung (WCAG 2.2.2 / 2.3.3) */
+.sync-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  margin-bottom: var(--space-6);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.sync-demo__status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.sync-demo__indicator {
+  position: relative;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.sync-demo__indicator::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--color-accent);
+  animation: sync-pulse 2.2s ease-out infinite;
+}
+
+.sync-demo__track {
+  flex: 1 1 12rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-surface-accent);
+  overflow: hidden;
+}
+
+.sync-demo__bar {
+  width: 35%;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--color-primary);
+  animation: sync-slide 3s ease-in-out infinite alternate;
+}
+
+.sync-demo--paused .sync-demo__indicator::after,
+.sync-demo--paused .sync-demo__bar {
+  animation-play-state: paused;
+}
+
+@keyframes sync-pulse {
+  0%   { transform: scale(0.9); opacity: 0.9; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+@keyframes sync-slide {
+  0%   { transform: translateX(0%); }
+  100% { transform: translateX(185%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sync-demo__indicator::after,
+  .sync-demo__bar {
+    animation: none;
+  }
+}
+
+/* Lizenz-Badge & Hinweisbox auf medien.html */
+.badge-license {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-surface-accent);
+  color: var(--color-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.media-table-wide {
+  max-width: none;
+}
