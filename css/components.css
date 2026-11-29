@@ -509,12 +509,6 @@ thead th {
   color: var(--color-text-muted);
 }
 
-.audio-player {
-  display: block;
-  width: 100%;
-  margin-block: var(--space-3) var(--space-4);
-}
-
 /* Transkripte & Videobeschreibungen (WCAG 1.2.1 / 1.2.3) */
 .transcript {
   margin-top: var(--space-3);

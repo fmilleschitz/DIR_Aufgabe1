@@ -1,10 +1,8 @@
 /* ==========================================================================
    Medien-Steuerung (Aufgabe 2 – Urheberrecht & WCAG 2.2 AA)
    --------------------------------------------------------------------------
-   1) Pause-/Fortsetzen-Button für die CSS-Sync-Animation (WCAG 2.2.2 Pause,
-      Stop, Hide). Respektiert zusätzlich prefers-reduced-motion automatisch.
-   2) Optionale, nutzerinitiierte Soundeffekt-Vorschau (kein Autoplay,
-      WCAG 1.4.2 Audio Control).
+   Pause-/Fortsetzen-Button für die CSS-Sync-Animation (WCAG 2.2.2 Pause,
+   Stop, Hide). Respektiert zusätzlich prefers-reduced-motion automatisch.
    ========================================================================== */
 
 (function () {

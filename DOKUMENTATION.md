@@ -63,14 +63,12 @@ DIR_Aufgabe1/
 │   │   ├── split-editor-demo.webm      Split-Screen-Editor-Demo, 1280×720, 37 s (JiyuSoftware, CC BY-SA 4.0)
 │   │   ├── split-editor-demo-poster.jpg Vorschaubild zum Video (JiyuSoftware, CC BY-SA 4.0)
 │   │   └── split-editor-demo-de.vtt    Deutsche WebVTT-Untertitel (Eigenwerk TNotes GmbH)
-│   ├── audio/
-│   │   ├── success-click.wav           UI-Bestätigungston, 0,4 s (Versatile Virtuoso, CC BY-SA 4.0)
-│   │   └── demo-background-loop.mp3    Instrumental-Loop, 36 s (Kevin MacLeod, CC BY 3.0)
 │   └── fonts/
 │       ├── inter-latin-*.woff2         Webfont Inter 400–800 (latin & latin-ext, SIL OFL 1.1)
 │       ├── Inter-OFL.txt               Vollständiger Lizenztext für Inter
 │       ├── jetbrains-mono-latin-*.woff2 Webfont JetBrains Mono 400 & 700 (latin & latin-ext, SIL OFL 1.1)
 │       └── JetBrainsMono-OFL.txt       Vollständiger Lizenztext für JetBrains Mono
+├── .nojekyll                Deaktiviert Jekyll-Build auf GitHub Pages (schnelleres Ausliefern statischer Assets)
 └── tools/
     └── contrast-check.py    prüft alle Farbpaare gegen WCAG AA
 ```
@@ -131,10 +129,10 @@ Reines HTML/CSS/JS, weil:
 
 ### Methodisches Vorgehen bei Auswahl & Rechteprüfung
 1. **Ausschluss nicht-kommerzieller Lizenzen (`NC`):** Da TNotes GmbH ein gewerblicher Webshop mit kostenpflichtigen Tarifen (Pro / Business) ist, wurden sämtliche Medien mit `CC BY-NC` oder unklarer Stock-Lizenz ausgeschlossen.
-2. **Prüfung über Wikimedia Commons & offizielle Repositories:** Für externe Bilder, Grafiken, Video- und Audiodateien wurden die Original-Metadaten (Urheber:in, Lizenzversion, Lizenz-URL, Quelle, Dateiformat) direkt über die Wikimedia-Commons-API verifiziert. Für Webfonts wurden die offiziellen WOFF2-Pakete inklusive der zugehörigen `OFL.txt`-Lizenzdateien bezogen.
+2. **Prüfung über Wikimedia Commons & offizielle Repositories:** Für externe Bilder, Grafiken und das Video wurden die Original-Metadaten (Urheber:in, Lizenzversion, Lizenz-URL, Quelle, Dateiformat) direkt über die Wikimedia-Commons-API verifiziert. Für Webfonts wurden die offiziellen WOFF2-Pakete inklusive der zugehörigen `OFL.txt`-Lizenzdateien bezogen.
 3. **Prüfung auf Persönlichkeitsrechte (§ 78 öUrhG – Recht am eigenen Bild):** Creative-Commons-Lizenzen decken ausschließlich das Urheberrecht ab, nicht jedoch Bildnisrechte abgebildeter Personen. Bei der Fotoauswahl wurden daher bewusst **personenfreie** Arbeitsplatz-Motive gewählt (ein zwischenzeitlich geprüftes Entwickler-Porträtfoto wurde aus diesem Grund verworfen).
-4. **Abgrenzung Sammelwerk vs. Bearbeitung bei `CC BY-SA 4.0`:** Das Video (`split-editor-demo.webm`) und der Soundeffekt (`success-click.wav`) stehen unter `CC BY-SA 4.0`. Sie werden **unverändert** in die Website eingebettet. Rechtlich bildet die Website ein *Sammelwerk* (engl. *Collection*, Abschnitt 1 lit. b CC BY-SA 4.0) und keine Bearbeitung (*Adapted Material*) des jeweiligen Mediums – die ShareAlike-Pflicht greift daher nicht auf die übrigen Inhalte des Webshops über. Dennoch werden vollständige TASL-Angaben und direkte Lizenzlinks ausgegeben.
-5. **Prüfung auf Verwertungsgesellschaften (AKM / GEMA):** Bei Musik und Soundeffekten wurde gezielt auf lizenz- und AKM-/GEMA-freies Material unter Creative Commons (Kevin MacLeod, Versatile Virtuoso) geachtet, sodass keine zusätzlichen Tantiemen oder Sende-/Streaming-Meldungen anfallen.
+4. **Abgrenzung Sammelwerk vs. Bearbeitung bei `CC BY-SA 4.0`:** Das Video (`split-editor-demo.webm`) steht unter `CC BY-SA 4.0` und wird **unverändert** in die Website eingebettet. Rechtlich bildet die Website ein *Sammelwerk* (engl. *Collection*, Abschnitt 1 lit. b CC BY-SA 4.0) und keine Bearbeitung (*Adapted Material*) des Videos – die ShareAlike-Pflicht greift daher nicht auf die übrigen Inhalte des Webshops über. Dennoch werden vollständige TASL-Angaben und direkte Lizenzlinks ausgegeben.
+5. **Bewusster Verzicht auf Musik und Soundeffekte:** Auf Hintergrundmusik und Soundeffekte wird auf der Website bewusst verzichtet (auch das Demo-Video ist stumm). Damit fallen weder AKM-/GEMA-Tantiemen noch akustische Störungen (z. B. für Screenreader-Nutzer:innen) an. Die rechtliche Einordnung ist dennoch in `medien.html` dokumentiert.
 6. **Lokal gehostete Webfonts (Urheberrecht + DSGVO):** Beide Schriftarten (*Inter* und *JetBrains Mono*) stehen unter der **SIL Open Font License 1.1 (OFL-1.1)**, die kommerzielle Web-Einbettung per `@font-face` erlaubt. Die WOFF2-Dateien (inkl. `latin-ext` für deutsche Umlaute ä/ö/ü/ß und €) sowie die Lizenztexte (`Inter-OFL.txt`, `JetBrainsMono-OFL.txt`) liegen **lokal** unter `assets/fonts/`. Es werden keinerlei Verbindungen zu Google Fonts oder anderen externen CDNs aufgebaut (relevant auch für Aufgabe 5 – Datenschutz / Urteil LG München I, Az. 3 O 17493/20).
 7. **Gesetzliches Zitatrecht (§ 42f öUrhG) bei Fremdtexten:** Neben den selbst verfassten Website-Texten (Eigenwerk der TNotes GmbH) ist ein kurzes englischsprachiges Originalzitat von John Gruber zur Markdown-Designphilosophie auf `index.html` eingebunden. Alle Voraussetzungen des § 42f Abs. 1 Z 1 öUrhG sind erfüllt:
    - **Belegfunktion:** Der umliegende Fließtext setzt sich inhaltlich mit dem Zitat auseinander (warum TNotes Klartext-Markdown direkt im Git-Repo speichert).
@@ -143,7 +141,7 @@ Reines HTML/CSS/JS, weil:
    - **Quellen- und Urheberangabe:** Vollständige Nennung von Autor, Werktitel, Jahr und Original-URL direkt unter dem Zitat sowie in `medien.html`.
 8. **Abgrenzung Urheberrecht vs. Markenrecht beim Git-Icon:** Das eingebundene `git-icon.svg` von Jason Long ist urheberrechtlich unter `CC BY 3.0` lizenziert; zusätzlich ist „Git“ eine Marke der Software Freedom Conservancy. In `medien.html` ist explizit dokumentiert, dass das Symbol rein beschreibend (nominativ) zur Kennzeichnung der Git-Integration verwendet wird.
 
-### Übersicht der integrierten Medien (alle 5 Pflichtkategorien)
+### Übersicht der integrierten Medien
 
 | Kategorie | Medium / Datei | Urheber:in | Lizenz / Rechtsgrundlage | Kommerzielle Verwertungsrechte | Einsatzort |
 |---|---|---|---|---|---|
@@ -154,18 +152,16 @@ Reines HTML/CSS/JS, weil:
 | **Grafik (SVG)** | `assets/img/logo.svg` & Inline-Icons | TNotes GmbH | Eigenwerk | Vollständige Rechte beim Unternehmen | Alle Seiten |
 | **Video & Poster** | `assets/video/split-editor-demo.webm` & `split-editor-demo-poster.jpg` | JiyuSoftware | CC BY-SA 4.0 | Kommerziell erlaubt gegen TASL; unverändert im Sammelwerk | `index.html` (`#einblick`) |
 | **Animation** | CSS-Sync-Status (`css/components.css`, `js/media.js`) | TNotes GmbH | Eigenwerk | Vollständige Rechte beim Unternehmen; pausierbar (WCAG 2.2.2) | `index.html` (`#einblick`) |
-| **Musik** | `assets/audio/demo-background-loop.mp3` | Kevin MacLeod | CC BY 3.0 | Kommerziell erlaubt gegen TASL, AKM-/GEMA-frei | `index.html` (`#einblick`) |
-| **Soundeffekt** | `assets/audio/success-click.wav` | Versatile Virtuoso | CC BY-SA 4.0 | Kommerziell erlaubt gegen TASL; unverändert im Sammelwerk | `index.html` (`#einblick`) |
 | **Schriftart** | Inter 400–800 (`assets/fonts/inter-*.woff2`) | Rasmus Andersson | SIL OFL 1.1 | Kommerziell & Web-Embedding frei; `Inter-OFL.txt` lokal beigelegt | Alle Seiten (`--font-sans`) |
 | **Schriftart** | JetBrains Mono 400/700 (`assets/fonts/jetbrains-mono-*.woff2`) | JetBrains s.r.o. | SIL OFL 1.1 | Kommerziell & Web-Embedding frei; `JetBrainsMono-OFL.txt` beigelegt | Alle Seiten (`--font-mono`) |
 | **Texte** | Website-Copy, UI-Texte, `split-editor-demo-de.vtt`, Transkripte | TNotes GmbH | Eigenwerk | Vollständige Rechte beim Unternehmen | Alle Seiten |
 | **Text (Zitat)** | Originalzitat Markdown-Philosophie (`index.html`) | John Gruber | Zitatrecht (§ 42f öUrhG) | Gesetzliche freie Werknutzung (Belegfunktion, Kleinzitat, Quelle) | `index.html` (`#einblick`) |
 
 ### Technische Umsetzung & Barrierefreiheit der neuen Medien
-- **Startseite (`index.html`):** Neuer Abschnitt `#einblick` („Einblick & Docs-as-Code-Workflow“) integriert Foto, Workflow-SVG, pausierbare Git-Sync-CSS-Animation, HTML5-`<video>` mit Poster und `<track kind="captions">`, zwei HTML5-`<audio>`-Player (Soundeffekt & Musik), die beiden Technologie-SVGs (Markdown & Git) sowie das Fachzitat – jeweils mit direkter Quellen-/Lizenzangabe und Link auf `medien.html`.
-- **Urheberrechtsseite (`medien.html`):** Vollständig ausformuliert (alle Platzhalter/TODOs entfernt) mit Inhaltsverzeichnis, Grundsätzen zur Rechteklärung, kompletter 14-zeiliger Medientabelle, ausführlicher Darstellung der Verwertungsrechte für alle 5 Medienarten sowie rechtlichen Hinweisen zu NC-Ausschluss, Markenrecht und WCAG.
-- **Kein Autoplay (WCAG 1.4.2):** Weder `<video>` noch `<audio>` starten automatisch; beide nutzen native, tastaturbedienbare `controls` und `preload="metadata"`.
-- **Untertitel & Transkripte (WCAG 1.2.1 / 1.2.2 / 1.2.3):** Das Video enthält deutsche WebVTT-Untertitel (`assets/video/split-editor-demo-de.vtt`) sowie eine ausklappbare Videobeschreibung (`<details class="transcript">`). Auch beide Audiodateien bieten ausklappbare Audiobeschreibungen.
+- **Startseite (`index.html`):** Neuer Abschnitt `#einblick` („Einblick & Docs-as-Code-Workflow“) integriert Foto, Workflow-SVG, pausierbare Git-Sync-CSS-Animation, HTML5-`<video>` mit Poster und `<track kind="captions">`, die beiden Technologie-SVGs (Markdown & Git) sowie das Fachzitat – jeweils mit direkter Quellen-/Lizenzangabe und Link auf `medien.html`.
+- **Urheberrechtsseite (`medien.html`):** Vollständig ausformuliert (alle Platzhalter/TODOs entfernt) mit Inhaltsverzeichnis, Grundsätzen zur Rechteklärung, kompletter Medientabelle, ausführlicher Darstellung der Verwertungsrechte nach Medienart (inkl. Begründung zum Verzicht auf Musik/Soundeffekte) sowie rechtlichen Hinweisen zu NC-Ausschluss, Markenrecht und WCAG.
+- **Kein Autoplay (WCAG 1.4.2):** Das `<video>` startet nicht automatisch, nutzt native, tastaturbedienbare `controls` und `preload="metadata"`.
+- **Untertitel & Transkript (WCAG 1.2.1 / 1.2.2 / 1.2.3):** Das Video enthält deutsche WebVTT-Untertitel (`assets/video/split-editor-demo-de.vtt`) sowie eine ausklappbare Videobeschreibung (`<details class="transcript">`).
   > **Technischer Hinweis zu `file://`:** Einige Browser blockieren `<track>`-WebVTT-Dateien aus CORS-Gründen beim direkten Öffnen über `file://`. Durch das zusätzlich vorhandene `<details>`-Transkript bleibt das Video auch ohne Webserver barrierefrei; zum Testen der WebVTT-Einblendung im Player genügt `python3 -m http.server 8000`.
 - **Animation steuerbar (WCAG 2.2.2 / 2.3.3):** `js/media.js` stellt den Button „Animation pausieren / fortsetzen“ (`aria-pressed`) bereit; bei aktivierter Betriebssystem-Einstellung `prefers-reduced-motion: reduce` bleibt die Animation von Beginn an angehalten.
 - **Footer-Navigation (`js/site-config.js`):** Neuer Ankerlink „Einblick & Medien“ (`index.html#einblick`) in der Spalte „Produkt“, sodass die Medien direkt von jeder Seite erreichbar sind.
@@ -177,14 +173,14 @@ Reines HTML/CSS/JS, weil:
 | Kriterium | Umsetzung |
 |---|---|
 | 1.1.1 Nicht-Text-Inhalt | Aussagekräftige `alt`-Texte an allen informativen Bildern/SVGs; dekorative SVGs mit `aria-hidden="true"`; eigenständige SVG-Dateien mit `<title>`/`<desc>` |
-| 1.2.1 Reine Audio-/Videoinhalte | Textbeschreibungen/Transkripte (`<details class="transcript">`) für stummes Video, Soundeffekt und Musik-Loop |
+| 1.2.1 Reine Audio-/Videoinhalte | Textbeschreibung/Transkript (`<details class="transcript">`) für das stumme Demo-Video |
 | 1.2.2 Untertitel (aufgezeichnet) | Deutsche WebVTT-Untertitel (`<track kind="captions" default>`) am Demo-Video |
 | 1.2.3 Audiodeskription / Medienalternative | Vollständige zeitgestempelte Textalternative direkt unter dem Video |
 | 1.3.1 Info und Beziehungen | Semantisches HTML, Landmarks, Überschriftenhierarchie, `<figure>`/`<figcaption>`, `<blockquote>`, `<label for>`, Tabellen mit `<th scope>` und `<caption>` |
 | 1.3.2 Sinnvolle Reihenfolge | DOM-Reihenfolge entspricht der visuellen Reihenfolge |
 | 1.3.5 Eingabezweck | `autocomplete` an Formularfeldern |
 | 1.4.1 Nicht nur Farbe | Links unterstrichen, aktive Seite unterstrichen, Fehler mit Icon und Text |
-| 1.4.2 Audiokontrolle | Kein `autoplay`; native `controls` für Start, Pause und Lautstärke an Video und Audio |
+| 1.4.2 Audiokontrolle | Keine automatische Tonwiedergabe, kein `autoplay`, native `controls` am Video |
 | 1.4.3 Kontrast (Minimum) | Alle Textfarben ≥ 4.5:1 (21/21 Kombinationen in `tools/contrast-check.py` bestanden) |
 | 1.4.4 Textgröße | `rem`-Einheiten, kein `maximum-scale` im Viewport |
 | 1.4.10 Reflow | Fluides Grid (`auto-fit/minmax`), Medien skalieren mit `max-width: 100%`, Tabellen in scrollbarem Wrapper |
@@ -228,7 +224,7 @@ Reines HTML/CSS/JS, weil:
 | Aufgabe | Datei(en) | Status / Was noch zu tun ist |
 |---|---|---|
 | **1 – Barrierefreiheit** | `barrierefreiheit.html` | Grundgerüst WCAG 2.2 AA fertig; Platzhalter in `barrierefreiheit.html` durch Erklärungstext ersetzen, WAVE/axe-Ergebnisse unter „Nicht barrierefreie Inhalte“ eintragen |
-| **2 – Urheberrecht** | `index.html`, `medien.html`, `css/fonts.css`, `css/tokens.css`, `js/media.js`, `assets/` | **Umgesetzt.** Alle 5 Medienarten lokal eingebunden, kommerzielle Verwertungsrechte geklärt, OFL-Lizenzdateien beigelegt und auf `medien.html` dokumentiert |
+| **2 – Urheberrecht** | `index.html`, `medien.html`, `css/fonts.css`, `css/tokens.css`, `js/media.js`, `assets/` | **Umgesetzt.** Bilder, Grafiken, Video, Animation, lokale Webfonts und Texte eingebunden, kommerzielle Verwertungsrechte geklärt, OFL-Lizenzdateien beigelegt und auf `medien.html` dokumentiert (bewusster Verzicht auf Musik/Soundeffekte ebenfalls begründet) |
 | **3 – Marke** | `about.html`, `assets/img/logo.svg` | Offen: Drei Markenformen mit Bild und `alt`-Text einfügen, Nizza-Tabelle befüllen. Neue Markenfarben in `tokens.css` ändern, `contrast-check.py` neu ausführen und neue Grafiken in `medien.html` ergänzen |
 | **4 – Lizenz** | `lizenz.html` | Offen: Texte in die drei vorbereiteten Abschnitte schreiben |
 | **5 – Datenschutz** | `datenschutz.html` | Offen: Texte einfügen. Für einen Cookie-Banner: neue Datei `js/consent.js`, Banner als nicht-modale Region mit Buttons gleicher Gewichtung, per Tastatur bedienbar, verdeckt keinen Fokus (2.4.11) |
@@ -255,17 +251,16 @@ Reines HTML/CSS/JS, weil:
   - genau ein `<h1>` pro Seite, keine übersprungenen Überschriftenebenen
   - keine doppelten IDs, keine defekten internen Links, Anker oder Asset-Pfade (`src` / `href` / `poster` / `@font-face url()`)
   - jedes `<img>` hat einen nicht-leeren `alt`-Text
-  - kein `autoplay` auf `<video>` oder `<audio>`, WebVTT-Track syntaktisch gültig, alle OFL-Lizenzdateien vorhanden
+  - kein `autoplay` auf `<video>`, WebVTT-Track syntaktisch gültig, alle OFL-Lizenzdateien vorhanden
   - keine verbleibenden `TODO`- oder `.placeholder`-Reste in `medien.html`
 
 ### Empfohlene manuelle Tests im Browser
-1. **Lokalen Server starten** (`python3 -m http.server 8000` im Projektordner) und `http://localhost:8000/` öffnen (damit auch `<track kind="captions">` im Video ohne `file://`-CORS-Sperre angezeigt wird).
+1. **Lokalen Server starten** (`python3 -m http.server 8000` im Projektordner) und `http://localhost:8000/` öffnen – oder direkt über GitHub Pages prüfen (damit `<track kind="captions">` im Video ohne `file://`-CORS-Sperre angezeigt wird).
 2. **WAVE** (Browser-Erweiterung) auf jeder Seite: 0 Errors, 0 Contrast Errors.
 3. **axe DevTools**: „Scan all of my page“, 0 Issues.
 4. **Medien-Check auf `index.html` & `medien.html`:**
    - Webfonts *Inter* und *JetBrains Mono* werden im Netzwerk-Tab ausschließlich lokal geladen (0 Requests an externe Font-CDNs).
    - Video spielt auf Klick mit deutschen Untertiteln ab; Videobeschreibung lässt sich per Tastatur (`Enter`/`Space`) öffnen.
-   - Beide Audio-Player starten nicht automatisch und lassen sich per Tastatur bedienen.
    - Button „Animation pausieren“ stoppt die Git-Sync-Animation; bei aktivierter OS-Option „Bewegung reduzieren“ startet sie pausiert.
 5. **Nur Tastatur:** Tab, Shift+Tab, Enter, Space, Escape. Jeder Fokus sichtbar? Skip-Link funktioniert? Menü auf schmalem Fenster bedienbar?
 6. **Zoom 200 % und 400 %** bzw. Fensterbreite 320 px: kein horizontales Scrollen, Medien und Tabellen brechen sauber um bzw. scrollen im Wrapper.
