@@ -29,8 +29,10 @@
   var logoSvg =
     '<svg class="brand__logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">' +
       '<rect width="32" height="32" rx="8" fill="#4338ca"/>' +
-      '<path d="M9 10h14M16 10v13" stroke="#fff" stroke-width="3" stroke-linecap="round"/>' +
-      '<circle cx="23" cy="23" r="2.5" fill="#a5b4fc"/>' +
+      '<path d="M22 0h2a8 8 0 0 1 8 8v2z" fill="#0f766e"/>' +
+      '<path d="M8.5 10h13M15 10v13.5" stroke="#fff" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M15 16.5c0 3.2 4.8 2.4 6.5 5.2" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" fill="none"/>' +
+      '<circle cx="22.5" cy="23" r="2.7" fill="#5eead4"/>' +
     '</svg>';
 
   var menuIcon =

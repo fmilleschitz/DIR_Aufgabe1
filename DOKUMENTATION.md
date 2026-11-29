@@ -1,8 +1,8 @@
 # Dokumentation – TNotes Webshop
 
-Hier halte ich fest, welche Schritte beim Aufbau des Grundgerüsts (Aufgabe 1 – Barrierefreiheit) sowie bei der Umsetzung von **Aufgabe 2 – Urheberrecht** durchgeführt wurden, welche technischen und rechtlichen Entscheidungen getroffen wurden und wie die restlichen Aufgaben eingebaut werden.
+Hier halte ich fest, welche Schritte beim Aufbau des Grundgerüsts (Aufgabe 1 – Barrierefreiheit) sowie bei der Umsetzung von **Aufgabe 2 – Urheberrecht** und **Aufgabe 3 – Marke** durchgeführt wurden, welche technischen und rechtlichen Entscheidungen getroffen wurden und wie die restlichen Aufgaben eingebaut werden.
 
-> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Barrierefreiheitserklärung, Lizenz, Datenschutz, Impressum, Marken) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 2 (Urheberrecht)** ist vollständig umgesetzt – inklusive aller Medienarten auf `index.html`, lokal gehosteter Schriftarten und der ausformulierten Urheberrechts- und Lizenzdokumentation auf `medien.html`.
+> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Barrierefreiheitserklärung, Lizenz, Datenschutz, Impressum) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 2 (Urheberrecht)** und **Aufgabe 3 (Marke)** sind vollständig umgesetzt (`index.html`, `medien.html`, `about.html` sowie alle lokalen Assets).
 
 ---
 
@@ -33,7 +33,7 @@ DIR_Aufgabe1/
 ├── index.html               Startseite: Hero, Funktionen, Einblick & Medien, Zielgruppen, Preise (Shop-Mock)
 ├── barrierefreiheit.html    Aufgabe 1 – Gliederung der Barrierefreiheitserklärung
 ├── medien.html              Aufgabe 2 – Vollständige Urheberrechts-, Quellen- und Lizenzdokumentation
-├── about.html               Aufgabe 3 – Team, 3 Markenformen, Nizza-Klassen-Tabelle (Platzhalter)
+├── about.html               Aufgabe 3 – Unternehmen & Team, 3 Markenformen, Nizza-Klassen, Kollisionsprüfung
 ├── lizenz.html              Aufgabe 4 – Gliederung Lizenzbedingungen (Platzhalter)
 ├── datenschutz.html         Aufgabe 5 – Gliederung nach den Datenarten aus Unternehmen.md (Platzhalter)
 ├── kontakt.html             Aufgabe 6 – barrierefreies Kontaktformular (Mock)
@@ -54,7 +54,10 @@ DIR_Aufgabe1/
 │   └── media.js             Pause-/Fortsetzen-Steuerung für die CSS-Animation (WCAG 2.2.2)
 ├── assets/
 │   ├── img/
-│   │   ├── logo.svg                    TNotes Logo / Favicon (Eigenwerk, Platzhalter bis Aufgabe 3)
+│   │   ├── logo.svg                    TNotes Marken-Signet / Favicon (Eigenwerk TNotes GmbH)
+│   │   ├── marke-wortbild.svg          Markenform 1: Wortbildmarke TNotes (Eigenwerk)
+│   │   ├── marke-farbmarke.svg         Markenform 2: Farbmarke Indigo / Code-Teal 70:30 (Eigenwerk)
+│   │   ├── marke-positionsmarke.svg    Markenform 3: Positionsmarke Git-Branch-Eck-Marker (Eigenwerk)
 │   │   ├── workspace-code.jpg          Foto: Laptop mit Code-Editor (Wikimedia Commons, CC0 1.0)
 │   │   ├── workflow-diagram.svg        Docs-as-Code Workflow-Diagramm (Eigenwerk TNotes GmbH)
 │   │   ├── markdown-mark.svg           Markdown-Symbol (Dustin Curtis, Wikimedia Commons, CC0 1.0)
@@ -168,7 +171,33 @@ Reines HTML/CSS/JS, weil:
 
 ---
 
-## 5. Umgesetzte WCAG-2.2-AA-Maßnahmen (Stand nach Aufgabe 1 & 2)
+## 5. Umsetzung Aufgabe 3 – Marke
+
+### Zielsetzung laut `Spec.md`
+1. Design von **drei unterschiedlichen, nicht-redundanten Markenformen** (Wortmarke + Wortbildmarke gelten als redundant und zählen nur als eine Form).
+2. Ausarbeitung einer **„About us“-Seite** (`about.html`), die Unternehmen, Team sowie alle drei Markenformen und deren Bedeutung erklärt.
+3. **Zuordnung zu passenden Nizza-Klassen** (inkl. Begründung).
+4. **Sicherstellung der Markenrechtsfreiheit** mit Fokus auf *Wortwahl*, *Bildwahl*, *Farbwahl*, *Positionswahl* und *Formwahl* (unter Berücksichtigung von EUIPO eSearch, Madrid Monitor, TMview, seeip).
+
+### Die drei konzipierten Markenformen (nicht redundant)
+
+| # | Markenform (§ 1 MSchG / Art. 3 Abs. 3 UMDV) | Asset | Gestaltungsprinzip & Bedeutung | Nizza-Klassen |
+|---|---|---|---|---|
+| **1** | **Wortbildmarke** (lit. b) | `assets/img/marke-wortbild.svg` + Signet `assets/img/logo.svg` & `js/layout.js` | Abgerundete Indigo-Kachel mit Code-Teal-Eckakzent, weißem „T“ (*Technical/Text*) mit abzweigendem Git-Branch-Commit-Knoten + Schriftzug „TNotes“ und Unterzeile „DOCS · MARKDOWN · GIT“. Bewusster Verzicht auf eine parallele reine Wortmarke. | **Kl. 9, Kl. 42, Kl. 35** |
+| **2** | **Farbmarke / Farbkombination** (lit. f Z ii) | `assets/img/marke-farbmarke.svg` | Abstrakte Zweifarbkombination ohne Kontur in systematisch festgelegter Proportion **70 : 30**: 70 % TNotes-Indigo (`#4338ca`, Pantone 2726 C, links) und 30 % Code-Teal (`#0f766e`, Pantone 3292 C, rechts). Identisch zu `css/tokens.css`. | **Kl. 9, Kl. 42** |
+| **3** | **Positionsmarke** (lit. d) | `assets/img/marke-positionsmarke.svg` | Diagonaler, zweifarbiger Git-Branch-Eck-Marker (Indigo + Code-Teal + weißer Commit-Knoten), stets fest positioniert in der **oberen rechten Ecke** von Software-Lizenzkarten, Handbüchern und Verpackungen; gestrichelte Konturen kennzeichnen den nicht beanspruchten Träger nach UMDV. | **Kl. 9, Kl. 16, Kl. 42** |
+
+### Markenrechtliche Prüfung & rechtliche Begründung
+- **Wortwahl:** Vorabrecherchen (Web & Registerabfragen zu Österreichisches Patentamt *seeip*, *EUIPO eSearch*, *TMview*, *WIPO Madrid Monitor*) ergaben keine identische AT-/EU-Eintragung für Git-Markdown-Editoren, zeigten jedoch ähnlich lautende Apps auf internationalen App-Plattformen (*T-Notes* im Microsoft Store, *Tnotes AI* auf Google Play) sowie beschreibenden Charakter des Bestandteils „Notes“ (§ 4 Abs. 1 Z 4 MSchG / Art. 7 Abs. 1 lit. c UMV). Deshalb wird bewusst **keine isolierte Wortmarke**, sondern ausschließlich eine grafisch stark geprägte **Wortbildmarke** beansprucht (mit Hinweis auf eine formelle amtliche Ähnlichkeitsrecherche vor realer Anmeldung).
+- **Bildwahl:** Vollständige Eigenentwicklung mit klarer Distanz zu geschützten Entwickler-Logos (GitHub Octocat, GitLab-Fuchs, Git-Raute, Obsidian-Kristall, Notion-Würfel, Markdown-`M↓`).
+- **Farbwahl:** Die 70:30-Kombination Indigo/Code-Teal kollidiert nicht mit bekannten Farbmarken (Telekom-Magenta, Milka-Lila, UPS-Braun, Sparkassen-Rot, Nivea-Blau) oder Wettbewerberfarben. Gemäß EuGH *Libertel* (C-104/01) und *Heidelberger Bauchemie* (C-49/02) sind Farbsystem und Proportion verbindlich definiert; der praktische Erfordernisnachweis der **Verkehrsdurchsetzung** (§ 4 Abs. 2 MSchG / Art. 7 Abs. 3 UMV) wird transparent erläutert.
+- **Positions- & Formwahl:** Klare Abgrenzung zu bekannten Positionsmarken (Louboutin-Sohle, Levi’s Red Tab, Drei-Streifen, Steiff-Knopf). Keine technisch bedingte oder durch die Art der Ware vorgegebene Form (§ 4 Abs. 1 Z 6 MSchG / Art. 7 Abs. 1 lit. e UMV).
+- **Nizza-Klassen (12. Ausgabe / TMclass):** Hybride Software-Angebote erfordern zwingend **Klasse 9** (herunterladbare Software) **und Klasse 42** (SaaS, Team-Workflows, technischer Support), ergänzt um **Klasse 35** (Online-Webshop für Softwarelizenzen bei der Wortbildmarke) sowie **Klasse 16** (gedruckte Handbücher, Lizenzkarten und Verpackungen bei der Positionsmarke).
+- **Konsistenz mit Aufgabe 1 & 2:** Alle neuen Markengrafiken sind barrierefrei gestaltet (hohe Kontraste ≥ 4.5:1 inkl. Weiß auf Code-Teal 5.47:1 in `tools/contrast-check.py`, SVG-`<title>`/`<desc>`, ausführliche `alt`-Texte, Inhaltsverzeichnis `<nav class="toc">` auf `about.html`) und wurden als Eigenwerke in `medien.html` nachgetragen.
+
+---
+
+## 6. Umgesetzte WCAG-2.2-AA-Maßnahmen (Stand nach Aufgabe 1–3)
 
 | Kriterium | Umsetzung |
 |---|---|
@@ -181,7 +210,7 @@ Reines HTML/CSS/JS, weil:
 | 1.3.5 Eingabezweck | `autocomplete` an Formularfeldern |
 | 1.4.1 Nicht nur Farbe | Links unterstrichen, aktive Seite unterstrichen, Fehler mit Icon und Text |
 | 1.4.2 Audiokontrolle | Keine automatische Tonwiedergabe, kein `autoplay`, native `controls` am Video |
-| 1.4.3 Kontrast (Minimum) | Alle Textfarben ≥ 4.5:1 (21/21 Kombinationen in `tools/contrast-check.py` bestanden) |
+| 1.4.3 Kontrast (Minimum) | Alle Textfarben ≥ 4.5:1 (22/22 Kombinationen in `tools/contrast-check.py` bestanden) |
 | 1.4.4 Textgröße | `rem`-Einheiten, kein `maximum-scale` im Viewport |
 | 1.4.10 Reflow | Fluides Grid (`auto-fit/minmax`), Medien skalieren mit `max-width: 100%`, Tabellen in scrollbarem Wrapper |
 | 1.4.11 Nicht-Text-Kontrast | Formularrahmen 4.83:1, Fokusring 7.9:1 bzw. 8.72:1 im Footer, Transkript-Rahmen 4.83:1 |
@@ -193,7 +222,7 @@ Reines HTML/CSS/JS, weil:
 | 2.4.2 Seitentitel | Eindeutiger `<title>` je Seite |
 | 2.4.3 Fokusreihenfolge | Logisch, Fehlerübersicht bzw. Feld bekommt gezielt den Fokus |
 | 2.4.4 Linkzweck | Sprechende Linktexte, Logo-Link „TNotes – zur Startseite“ |
-| 2.4.5 Mehrere Wege | Hauptnavigation, Footer-Navigation, Inhaltsverzeichnisse (`barrierefreiheit.html`, `medien.html`) |
+| 2.4.5 Mehrere Wege | Hauptnavigation, Footer-Navigation, Inhaltsverzeichnisse (`barrierefreiheit.html`, `medien.html`, `about.html`) |
 | 2.4.6 Überschriften/Labels | Beschreibende Überschriften und Labels |
 | 2.4.7 Fokus sichtbar | `:focus-visible`-Outline auf allen interaktiven Elementen |
 | 2.4.11 Fokus nicht verdeckt | `scroll-padding-top` für den Sticky-Header |
@@ -211,7 +240,7 @@ Reines HTML/CSS/JS, weil:
 
 ---
 
-## 6. Erweiterung: So kommen die restlichen Aufgaben dazu
+## 7. Erweiterung: So kommen die restlichen Aufgaben dazu
 
 ### Neue Seite anlegen
 1. `_template.html` kopieren, z. B. als `faq.html`
@@ -225,7 +254,7 @@ Reines HTML/CSS/JS, weil:
 |---|---|---|
 | **1 – Barrierefreiheit** | `barrierefreiheit.html` | Grundgerüst WCAG 2.2 AA fertig; Platzhalter in `barrierefreiheit.html` durch Erklärungstext ersetzen, WAVE/axe-Ergebnisse unter „Nicht barrierefreie Inhalte“ eintragen |
 | **2 – Urheberrecht** | `index.html`, `medien.html`, `css/fonts.css`, `css/tokens.css`, `js/media.js`, `assets/` | **Umgesetzt.** Bilder, Grafiken, Video, Animation, lokale Webfonts und Texte eingebunden, kommerzielle Verwertungsrechte geklärt, OFL-Lizenzdateien beigelegt und auf `medien.html` dokumentiert (bewusster Verzicht auf Musik/Soundeffekte ebenfalls begründet) |
-| **3 – Marke** | `about.html`, `assets/img/logo.svg` | Offen: Drei Markenformen mit Bild und `alt`-Text einfügen, Nizza-Tabelle befüllen. Neue Markenfarben in `tokens.css` ändern, `contrast-check.py` neu ausführen und neue Grafiken in `medien.html` ergänzen |
+| **3 – Marke** | `about.html`, `assets/img/logo.svg`, `assets/img/marke-*.svg`, `js/layout.js`, `medien.html` | **Umgesetzt.** Drei nicht-redundante Markenformen (Wortbildmarke, Farbmarke 70:30, Positionsmarke) designt, Team & Marken auf `about.html` erklärt, Nizza-Klassen (9, 16, 35, 42) zugeordnet, Kollisionsprüfung dokumentiert und neue SVGs in `medien.html` ergänzt |
 | **4 – Lizenz** | `lizenz.html` | Offen: Texte in die drei vorbereiteten Abschnitte schreiben |
 | **5 – Datenschutz** | `datenschutz.html` | Offen: Texte einfügen. Für einen Cookie-Banner: neue Datei `js/consent.js`, Banner als nicht-modale Region mit Buttons gleicher Gewichtung, per Tastatur bedienbar, verdeckt keinen Fokus (2.4.11) |
 | **6 – Gewerbe** | `impressum.html`, `kontakt.html` | Offen: Impressumsangaben einfügen, Platzhalter „Direkter Kontakt“ befüllen. Firmendaten können zusätzlich in `site-config.js` gepflegt werden |
@@ -234,6 +263,7 @@ Reines HTML/CSS/JS, weil:
 - **Buttons:** `.btn .btn--primary` / `.btn--secondary` / `.btn--block`
 - **Karten:** `.card` in einem `.grid` (bricht automatisch um)
 - **Medienfiguren:** `.media-figure` in `.media-grid`, inkl. `.media-figure__caption` und `.media-credit`
+- **Marken-Darstellungen:** `.brand-figure` + `.brand-specs` (`<dl>`) auf `about.html`
 - **Transkripte:** `<details class="transcript"><summary>…</summary><div class="transcript__body">…</div></details>`
 - **Statusmeldungen:** `<div class="alert alert--success" role="status">`
 - **Formulare:** Markup wie in `kontakt.html` mit `data-validate novalidate`, pro Feld `<p class="form__error" id="FELD-error">`
@@ -243,16 +273,16 @@ Reines HTML/CSS/JS, weil:
 
 ---
 
-## 7. Prüfungen & empfohlene manuelle Tests vor der Abgabe
+## 8. Prüfungen & empfohlene manuelle Tests vor der Abgabe
 
 ### Automatisiert geprüft
-- `python3 tools/contrast-check.py`: **21/21 Farbkombinationen bestanden**
+- `python3 tools/contrast-check.py`: **22/22 Farbkombinationen bestanden**
 - Automatisierter HTML- & Asset-Check aller Seiten (`index.html`, `medien.html`, `about.html`, `barrierefreiheit.html`, `datenschutz.html`, `impressum.html`, `kontakt.html`, `lizenz.html`):
   - genau ein `<h1>` pro Seite, keine übersprungenen Überschriftenebenen
   - keine doppelten IDs, keine defekten internen Links, Anker oder Asset-Pfade (`src` / `href` / `poster` / `@font-face url()`)
   - jedes `<img>` hat einen nicht-leeren `alt`-Text
   - kein `autoplay` auf `<video>`, WebVTT-Track syntaktisch gültig, alle OFL-Lizenzdateien vorhanden
-  - keine verbleibenden `TODO`- oder `.placeholder`-Reste in `medien.html`
+  - keine verbleibenden `TODO`- oder `.placeholder`-Reste in `medien.html` und `about.html`
 
 ### Empfohlene manuelle Tests im Browser
 1. **Lokalen Server starten** (`python3 -m http.server 8000` im Projektordner) und `http://localhost:8000/` öffnen – oder direkt über GitHub Pages prüfen (damit `<track kind="captions">` im Video ohne `file://`-CORS-Sperre angezeigt wird).

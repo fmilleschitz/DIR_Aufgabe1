@@ -37,6 +37,7 @@ PAIRS = [
     ("Weiß auf Primary (Button)",     "#ffffff", "#4338ca", 4.5),
     ("Weiß auf Primary-Hover",        "#ffffff", "#3730a3", 4.5),
     ("Akzent (Häkchen/SVG-Text) auf Weiß", "#0f766e", "#ffffff", 4.5),
+    ("Weiß auf Code-Teal (Farbmarke)", "#ffffff", "#0f766e", 4.5),
     ("Formularrahmen auf Weiß",       "#6b7280", "#ffffff", 3.0),
     ("Fehler auf Weiß",               "#b91c1c", "#ffffff", 4.5),
     ("Fehler auf Fehler-Hintergrund", "#b91c1c", "#fef2f2", 4.5),

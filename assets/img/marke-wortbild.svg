@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-labelledby="wb-title wb-desc">
+  <title id="wb-title">Wortbildmarke TNotes</title>
+  <desc id="wb-desc">Wortbildmarke der TNotes GmbH: Links ein abgerundetes Quadrat in Indigo (#4338ca) mit Code-Teal-Eckakzent (#0f766e), weißem Buchstaben T und abzweigendem Git-Branch-Commit-Knoten; rechts der Schriftzug TNotes mit dem Untertitel DOCS · GIT.</desc>
+  <rect width="640" height="200" rx="16" fill="#ffffff"/>
+
+  <!-- Signet (links) -->
+  <g transform="translate(56, 40)">
+    <rect width="120" height="120" rx="28" fill="#4338ca"/>
+    <!-- Code-Teal Eckakzent oben rechts -->
+    <path d="M82 0h10a28 28 0 0 1 28 28v10z" fill="#0f766e"/>
+    <!-- Weißes T + Git-Branch-Zweig -->
+    <path d="M30 37h52M56 37v52" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+    <path d="M56 62c0 12 18 9 25 19" stroke="#a5b4fc" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <circle cx="85" cy="86" r="10.5" fill="#5eead4"/>
+    <circle cx="85" cy="86" r="4.5" fill="#4338ca"/>
+  </g>
+
+  <!-- Wortbestandteil (rechts) -->
+  <g transform="translate(208, 114)">
+    <text x="0" y="0" font-family="Inter, system-ui, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.5">
+      <tspan fill="#4338ca">T</tspan><tspan fill="#1a1f2b">Notes</tspan>
+    </text>
+    <!-- Feine Trennlinie + fachlicher Claim -->
+    <line x1="2" y1="18" x2="292" y2="18" stroke="#d9dee7" stroke-width="2"/>
+    <text x="2" y="42" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="3.5" fill="#0f766e">DOCS · MARKDOWN · GIT</text>
+  </g>
+</svg>
