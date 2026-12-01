@@ -2,7 +2,7 @@
 
 Hier halte ich fest, welche Schritte beim Aufbau des Grundgerüsts (Aufgabe 1 – Barrierefreiheit) sowie bei der Umsetzung von **Aufgabe 2 – Urheberrecht** und **Aufgabe 3 – Marke** durchgeführt wurden, welche technischen und rechtlichen Entscheidungen getroffen wurden und wie die restlichen Aufgaben eingebaut werden.
 
-> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Datenschutz, Impressum) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 1 (Barrierefreiheit)**, **Aufgabe 2 (Urheberrecht)**, **Aufgabe 3 (Marke)** und **Aufgabe 4 (Lizenz)** sind vollständig umgesetzt (`index.html`, `barrierefreiheit.html`, `medien.html`, `about.html`, `lizenz.html` sowie alle lokalen Assets).
+> **Hinweis:** Alle sechs Aufgaben (**Aufgabe 1 – Barrierefreiheit**, **Aufgabe 2 – Urheberrecht**, **Aufgabe 3 – Marke**, **Aufgabe 4 – Lizenz**, **Aufgabe 5 – Datenschutz** und **Aufgabe 6 – Gewerbe**) sind auf allen Seiten umgesetzt. Lediglich unternehmensspezifische Musterdaten (wie `[Straße 1]`, `[0000]`, Firmenbuchnummer/UID) sind zur klaren Kennzeichnung als fiktive Beispielwerte in eckigen Klammern belassen.
 
 ---
 
@@ -36,8 +36,8 @@ DIR_Aufgabe1/
 ├── about.html               Aufgabe 3 – Unternehmen & Team, 3 Markenformen, Nizza-Klassen, Kollisionsprüfung
 ├── lizenz.html              Aufgabe 4 – Gliederung Lizenzbedingungen (Platzhalter)
 ├── datenschutz.html         Aufgabe 5 – Gliederung nach den Datenarten aus Unternehmen.md (Platzhalter)
-├── kontakt.html             Aufgabe 6 – barrierefreies Kontaktformular (Mock)
-├── impressum.html           Aufgabe 6 – Platzhalter Impressum
+├── kontakt.html             Aufgabe 6 – barrierefreies Kontaktformular (Mock) & direkte Kontaktdaten
+├── impressum.html           Aufgabe 6 – Impressum & Offenlegung (§ 5 ECG, § 14 UGB, § 63 GewO, §§ 24/25 MedienG)
 ├── _template.html           Vorlage für neue Seiten
 ├── css/
 │   ├── main.css             bindet alle Teile ein (nur diese Datei wird verlinkt)
@@ -256,8 +256,8 @@ Reines HTML/CSS/JS, weil:
 | **2 – Urheberrecht** | `index.html`, `medien.html`, `css/fonts.css`, `css/tokens.css`, `js/media.js`, `assets/` | **Umgesetzt.** Bilder, Grafiken, Video, Animation, lokale Webfonts und Texte eingebunden, kommerzielle Verwertungsrechte geklärt, OFL-Lizenzdateien beigelegt und auf `medien.html` dokumentiert (bewusster Verzicht auf Musik/Soundeffekte ebenfalls begründet) |
 | **3 – Marke** | `about.html`, `assets/img/logo.svg`, `assets/img/marke-*.svg`, `js/layout.js`, `medien.html` | **Umgesetzt.** Drei nicht-redundante Markenformen (Wortbildmarke, Farbmarke 70:30, Positionsmarke) designt, Team & Marken auf `about.html` erklärt, Nizza-Klassen (9, 16, 35, 42) zugeordnet, Kollisionsprüfung dokumentiert und neue SVGs in `medien.html` ergänzt |
 | **4 – Lizenz** | `lizenz.html`, `index.html` | **Umgesetzt.** Nutzungsrechte je Tarif (Free, Pro, Business), beim Unternehmen verbleibende Rechte (§ 40e UrhG) und Haftungsbeschränkung (PHG, KSchG, UGB, 12-Monats-Cap) auf `lizenz.html` eingefügt; Kaufhinweis unter den Preisen auf `index.html` ergänzt |
-| **5 – Datenschutz** | `datenschutz.html` | Offen: Texte einfügen. Für einen Cookie-Banner: neue Datei `js/consent.js`, Banner als nicht-modale Region mit Buttons gleicher Gewichtung, per Tastatur bedienbar, verdeckt keinen Fokus (2.4.11) |
-| **6 – Gewerbe** | `impressum.html`, `kontakt.html` | Offen: Impressumsangaben einfügen, Platzhalter „Direkter Kontakt“ befüllen. Firmendaten können zusätzlich in `site-config.js` gepflegt werden |
+| **5 – Datenschutz** | `datenschutz.html` | **Umgesetzt.** Datenschutzerklärung gemäß DSGVO & TKG 2021 eingefügt (Verantwortlicher, Webshop & Zahlung, Lizenz-Geräte-ID, Absturzberichte, Cookies, Webanalyse, Betroffenenrechte, DSB); eckige Kontakt-/Dienstleister-Platzhalter bei Bedarf finalisieren |
+| **6 – Gewerbe** | `impressum.html`, `kontakt.html` | **Umgesetzt.** Direkte Kontaktdaten auf `kontakt.html` eingetragen; vollständiges österreichisches Impressum & Offenlegung gemäß § 5 ECG, § 14 UGB, § 63 GewO, §§ 24/25 MedienG sowie AStG-Hinweis auf `impressum.html` erstellt |
 
 ### Wiederverwendbare Bausteine
 - **Buttons:** `.btn .btn--primary` / `.btn--secondary` / `.btn--block`
