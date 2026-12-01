@@ -2,7 +2,7 @@
 
 Hier halte ich fest, welche Schritte beim Aufbau des Grundgerüsts (Aufgabe 1 – Barrierefreiheit) sowie bei der Umsetzung von **Aufgabe 2 – Urheberrecht** und **Aufgabe 3 – Marke** durchgeführt wurden, welche technischen und rechtlichen Entscheidungen getroffen wurden und wie die restlichen Aufgaben eingebaut werden.
 
-> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Barrierefreiheitserklärung, Lizenz, Datenschutz, Impressum) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 2 (Urheberrecht)** und **Aufgabe 3 (Marke)** sind vollständig umgesetzt (`index.html`, `medien.html`, `about.html` sowie alle lokalen Assets).
+> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Lizenz, Datenschutz, Impressum) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 1 (Barrierefreiheit)**, **Aufgabe 2 (Urheberrecht)** und **Aufgabe 3 (Marke)** sind vollständig umgesetzt (`index.html`, `barrierefreiheit.html`, `medien.html`, `about.html` sowie alle lokalen Assets).
 
 ---
 
@@ -252,7 +252,7 @@ Reines HTML/CSS/JS, weil:
 
 | Aufgabe | Datei(en) | Status / Was noch zu tun ist |
 |---|---|---|
-| **1 – Barrierefreiheit** | `barrierefreiheit.html` | Grundgerüst WCAG 2.2 AA fertig; Platzhalter in `barrierefreiheit.html` durch Erklärungstext ersetzen, WAVE/axe-Ergebnisse unter „Nicht barrierefreie Inhalte“ eintragen |
+| **1 – Barrierefreiheit** | `barrierefreiheit.html` | **Umgesetzt.** Grundgerüst WCAG 2.2 AA & vollständige Barrierefreiheitserklärung (BaFG / WCAG 2.2 AA / EN 301 549) eingefügt; Kontakt-Platzhalter (`[Straße 1]`, `[0000]`) bei Aufgabe 6 finalisieren |
 | **2 – Urheberrecht** | `index.html`, `medien.html`, `css/fonts.css`, `css/tokens.css`, `js/media.js`, `assets/` | **Umgesetzt.** Bilder, Grafiken, Video, Animation, lokale Webfonts und Texte eingebunden, kommerzielle Verwertungsrechte geklärt, OFL-Lizenzdateien beigelegt und auf `medien.html` dokumentiert (bewusster Verzicht auf Musik/Soundeffekte ebenfalls begründet) |
 | **3 – Marke** | `about.html`, `assets/img/logo.svg`, `assets/img/marke-*.svg`, `js/layout.js`, `medien.html` | **Umgesetzt.** Drei nicht-redundante Markenformen (Wortbildmarke, Farbmarke 70:30, Positionsmarke) designt, Team & Marken auf `about.html` erklärt, Nizza-Klassen (9, 16, 35, 42) zugeordnet, Kollisionsprüfung dokumentiert und neue SVGs in `medien.html` ergänzt |
 | **4 – Lizenz** | `lizenz.html` | Offen: Texte in die drei vorbereiteten Abschnitte schreiben |
