@@ -145,11 +145,18 @@
 .card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   padding: var(--space-5);
   background: var(--color-bg);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
+}
+
+.card h3,
+.card h4 {
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .card > :last-child {

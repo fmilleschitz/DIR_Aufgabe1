@@ -2,7 +2,7 @@
 
 Hier halte ich fest, welche Schritte beim Aufbau des Grundgerüsts (Aufgabe 1 – Barrierefreiheit) sowie bei der Umsetzung von **Aufgabe 2 – Urheberrecht** und **Aufgabe 3 – Marke** durchgeführt wurden, welche technischen und rechtlichen Entscheidungen getroffen wurden und wie die restlichen Aufgaben eingebaut werden.
 
-> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Lizenz, Datenschutz, Impressum) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 1 (Barrierefreiheit)**, **Aufgabe 2 (Urheberrecht)** und **Aufgabe 3 (Marke)** sind vollständig umgesetzt (`index.html`, `barrierefreiheit.html`, `medien.html`, `about.html` sowie alle lokalen Assets).
+> **Hinweis:** Die rechtlichen Texte der noch offenen Aufgaben (Datenschutz, Impressum) sind weiterhin als Gliederung mit gestrichelten Platzhalter-Boxen (`.placeholder`) vorbereitet. **Aufgabe 1 (Barrierefreiheit)**, **Aufgabe 2 (Urheberrecht)**, **Aufgabe 3 (Marke)** und **Aufgabe 4 (Lizenz)** sind vollständig umgesetzt (`index.html`, `barrierefreiheit.html`, `medien.html`, `about.html`, `lizenz.html` sowie alle lokalen Assets).
 
 ---
 
@@ -255,7 +255,7 @@ Reines HTML/CSS/JS, weil:
 | **1 – Barrierefreiheit** | `barrierefreiheit.html` | **Umgesetzt.** Grundgerüst WCAG 2.2 AA & vollständige Barrierefreiheitserklärung (BaFG / WCAG 2.2 AA / EN 301 549) eingefügt; Kontakt-Platzhalter (`[Straße 1]`, `[0000]`) bei Aufgabe 6 finalisieren |
 | **2 – Urheberrecht** | `index.html`, `medien.html`, `css/fonts.css`, `css/tokens.css`, `js/media.js`, `assets/` | **Umgesetzt.** Bilder, Grafiken, Video, Animation, lokale Webfonts und Texte eingebunden, kommerzielle Verwertungsrechte geklärt, OFL-Lizenzdateien beigelegt und auf `medien.html` dokumentiert (bewusster Verzicht auf Musik/Soundeffekte ebenfalls begründet) |
 | **3 – Marke** | `about.html`, `assets/img/logo.svg`, `assets/img/marke-*.svg`, `js/layout.js`, `medien.html` | **Umgesetzt.** Drei nicht-redundante Markenformen (Wortbildmarke, Farbmarke 70:30, Positionsmarke) designt, Team & Marken auf `about.html` erklärt, Nizza-Klassen (9, 16, 35, 42) zugeordnet, Kollisionsprüfung dokumentiert und neue SVGs in `medien.html` ergänzt |
-| **4 – Lizenz** | `lizenz.html` | Offen: Texte in die drei vorbereiteten Abschnitte schreiben |
+| **4 – Lizenz** | `lizenz.html`, `index.html` | **Umgesetzt.** Nutzungsrechte je Tarif (Free, Pro, Business), beim Unternehmen verbleibende Rechte (§ 40e UrhG) und Haftungsbeschränkung (PHG, KSchG, UGB, 12-Monats-Cap) auf `lizenz.html` eingefügt; Kaufhinweis unter den Preisen auf `index.html` ergänzt |
 | **5 – Datenschutz** | `datenschutz.html` | Offen: Texte einfügen. Für einen Cookie-Banner: neue Datei `js/consent.js`, Banner als nicht-modale Region mit Buttons gleicher Gewichtung, per Tastatur bedienbar, verdeckt keinen Fokus (2.4.11) |
 | **6 – Gewerbe** | `impressum.html`, `kontakt.html` | Offen: Impressumsangaben einfügen, Platzhalter „Direkter Kontakt“ befüllen. Firmendaten können zusätzlich in `site-config.js` gepflegt werden |
 
